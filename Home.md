@@ -14,6 +14,7 @@
 ## ━ How to Initialize the Module?
 
 Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
+(test)[https://github.com/ov-sa/DBify-Library/wiki#-modules]
 
 ```lua
 --Declare it globally only once
