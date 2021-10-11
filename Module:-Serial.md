@@ -48,7 +48,7 @@ end, ...)
 ---
 
 ### ━ dbify.serial.getData()
-##### @Objective: Retrieves serialdatas of a valid serial.
+##### @Objective: Retrieves serial datas of a valid serial.
 ```lua
 dbify.serial.getData(serial, {
     --These are serial datas to be retrieved
