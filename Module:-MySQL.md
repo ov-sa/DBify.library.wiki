@@ -1,5 +1,5 @@
 ### ━ dbify.mysql.table.isValid()
-##### @Objective: Validates the existence of a MySQL table
+##### @Objective: Validates the existence of a MySQL table.
 ```lua
 dbify.mysql.table.isValid(tableName, callback(result, arguments)
     print(tostring(result))
@@ -10,7 +10,7 @@ end, ...)
 ---
 
 ### ━ dbify.mysql.table.fetchContents()
-##### @Objective: Fetches complete contents of a valid MySQL table
+##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
 dbify.mysql.table.fetchContents(tableName, callback(result, arguments)
     print(toJSON(result))
@@ -21,7 +21,7 @@ end, ...)
 ---
 
 ### ━ dbify.mysql.column.isValid()
-##### @Objective: Validates the existence of column of a valid MySQL table
+##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
 dbify.mysql.column.isValid(tableName, columnName, callback(result, arguments)
     print(tostring(result))
@@ -32,7 +32,7 @@ end, ...)
 ---
 
 ### ━ dbify.mysql.column.areValid()
-##### @Objective: Validates the existence of multiple columns of a valid MySQL table
+##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
 dbify.mysql.column.areValid(tableName, columns, callback(result, arguments)
     print(tostring(result))
@@ -43,7 +43,7 @@ end, ...)
 ---
 
 ### ━ dbify.mysql.data.set()
-##### @Objective: Sets column datas of a valid MySQL table & columns
+##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
 dbify.mysql.data.set(tableName, {
     --These are column datas to be updated
@@ -64,7 +64,7 @@ end, ...)
 ---
 
 ### ━ dbify.mysql.data.get()
-##### @Objective: Retrieves column datas of a valid MySQL table
+##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
 dbify.db.data.get(tableName, {
     --These are column datas to be retrieved
