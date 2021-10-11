@@ -20,14 +20,20 @@ end, ...)
 
 ---
 
---Objective: Deletes an existing serial
+### ━ dbify.serial.delete()
+##### @Objective: Deletes an existing serial.
+```lua
 dbify.serial.delete(serial, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Sets serial datas of a valid serial
+### ━ dbify.serial.setData()
+##### @Objective: Sets serial datas of a valid serial.
+```lua
 dbify.serial.setData(serial, {
     --These are serial datas to be updated
     {dataName1, dataValue1},
@@ -37,7 +43,7 @@ dbify.serial.setData(serial, {
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
-
+```
 
 --Objective: Retrieves serial datas of a valid serial
 dbify.serial.getData(serial, {
