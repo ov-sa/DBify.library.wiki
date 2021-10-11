@@ -27,6 +27,7 @@ dbify.account.delete(accountName, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
 ---
 
