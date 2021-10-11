@@ -1,5 +1,3 @@
-### 📚 MySQL Module
----
 ```lua
 --Objective: Validates the existence of a MySQL table
 dbify.mysql.table.isValid(tableName, callback(result, arguments)
