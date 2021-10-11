@@ -1,0 +1,61 @@
+### ━ dbify.account.fetchAll()
+##### @Objective: Fetches all existing accounts.
+```lua
+dbify.account.fetchAll(callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.account.add()
+##### @Objective: Adds a new account.
+```lua
+dbify.account.add(accountName, callback(result, arguments)
+    print(tostring(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.account.delete()
+##### @Objective: Deletes an existing account.
+```lua
+dbify.account.delete(accountName, callback(result, arguments)
+    print(tostring(result))
+    print(toJSON(arguments))
+end, ...)
+
+---
+
+### ━ dbify.account.setData()
+##### @Objective: Sets account datas of a valid account.
+```lua
+dbify.account.setData(accountName, {
+    --These are account datas to be updated
+    {dataName1, dataValue1},
+    {dataName2, dataValue2},
+    ...
+}, callback(result, arguments)
+    print(tostring(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.account.getData()
+##### @Objective: Retrieves account datas of a valid account.
+```lua
+dbify.account.getData(accountName, {
+    --These are account datas to be retrieved
+    dataName1,
+    dataName2,
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
