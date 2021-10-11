@@ -1,33 +1,50 @@
+### ━ dbify.mysql.table.isValid()
+##### @Objective: Validates the existence of a MySQL table
 ```lua
---Objective: Validates the existence of a MySQL table
 dbify.mysql.table.isValid(tableName, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Fetches complete contents of a valid MySQL table
+### ━ dbify.mysql.table.fetchContents()
+##### @Objective: Fetches complete contents of a valid MySQL table
+```lua
 dbify.mysql.table.fetchContents(tableName, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Validates the existence of column of a valid MySQL table
+### ━ dbify.mysql.column.isValid()
+##### @Objective: Validates the existence of column of a valid MySQL table
+```lua
 dbify.mysql.column.isValid(tableName, columnName, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Validates the existence of multiple columns of a valid MySQL table
+### ━ dbify.mysql.column.areValid()
+##### @Objective: Validates the existence of multiple columns of a valid MySQL table
+```lua
 dbify.mysql.column.areValid(tableName, columns, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Sets column datas of valid MySQL table & columns
+### ━ dbify.mysql.data.set()
+##### @Objective: Sets column datas of a valid MySQL table & columns
+```lua
 dbify.mysql.data.set(tableName, {
     --These are column datas to be updated
     {data_columnName1, data_columnValue1},
@@ -42,9 +59,13 @@ dbify.mysql.data.set(tableName, {
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Retrieves column datas of a valid MySQL table
+### ━ dbify.mysql.data.get()
+##### @Objective: Retrieves column datas of a valid MySQL table
+```lua
 dbify.db.data.get(tableName, {
     --These are column datas to be retrieved
     data_columnName1,
