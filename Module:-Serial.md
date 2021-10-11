@@ -1,23 +1,24 @@
-```
-
-## ━ Module APIs
-
-### 📚 Serial Module
----
+### ━ dbify.serial.fetchAll()
+##### @Objective: Fetches all existing serials.
 ```lua
---Objective: Fetches all existing serials
 dbify.serial.fetchAll(callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
---Objective: Adds a new serial
+### ━ dbify.serial.add()
+##### @Objective: Adds a new serial.
+```lua
 dbify.serial.add(serial, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
+```
 
+---
 
 --Objective: Deletes an existing serial
 dbify.serial.delete(serial, callback(result, arguments)
