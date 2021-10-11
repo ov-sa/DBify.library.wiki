@@ -1,3 +1,5 @@
+---
+
 ## ━ How to get started?
 
 1. Head over to [DBify's Releases](https://github.com/ov-sa/DBify-Library/releases) and download the latest build.
@@ -7,6 +9,8 @@
 5. Presuming you have installed the library, this page guides you on how to get started with the framework!
 6. Initialize **DBify's** module within the resource you want to use it.
 
+---
+
 ## ━ How to Initialize the Module?
 
 Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
@@ -15,6 +19,8 @@ Add the below code once in either of the server-sided `.lua` script of the resou
 --Declare it globally only once
 loadstring(exports.dbify_library:fetchImports())()
 ```
+
+---
 
 ## ━ How to turn off auto Account/Serial synchronization?
 
