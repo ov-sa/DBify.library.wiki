@@ -1,4 +1,4 @@
-### ━ Module APIs
+### ━ Modules
 
 - [MySQL](#)
 - [Account](#)
