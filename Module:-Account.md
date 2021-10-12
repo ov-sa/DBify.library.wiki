@@ -14,10 +14,10 @@ end, ...)
 
 ---
 
-### ━ dbify.account.add()
-##### @Objective: Adds a new account.
+### ━ dbify.account.create()
+##### @Objective: Creates a new account.
 ```lua
-dbify.account.add(accountName, callback(result, arguments)
+dbify.account.create(accountName, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
