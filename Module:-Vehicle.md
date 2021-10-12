@@ -14,10 +14,10 @@ end, ...)
 
 ---
 
-### ━ dbify.vehicle.add()
-##### @Objective: Adds a new vehicle.
+### ━ dbify.vehicle.create()
+##### @Objective: Creates a new vehicle.
 ```lua
-dbify.vehicle.add(vehicle, callback(vehicleID, arguments)
+dbify.vehicle.create(vehicle, callback(vehicleID, arguments)
     print(tostring(vehicleID))
     print(toJSON(arguments))
 end, ...)
