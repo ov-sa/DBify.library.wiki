@@ -2,7 +2,7 @@
 ##### @Objective: Fetches all existing accounts.
 ```lua
 dbify.account.fetchAll({
-    --These are key datas to be used for the condition query
+    --These are key datas to be used for the condition query (Optional)
     {key_columnName1, key_columnValue1},
     {key_columnName2, key_columnValue2},
     ...
