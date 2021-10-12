@@ -14,10 +14,10 @@ end, ...)
 
 ---
 
-### ━ dbify.serial.add()
-##### @Objective: Adds a new serial.
+### ━ dbify.serial.create()
+##### @Objective: Creates a new serial.
 ```lua
-dbify.serial.add(serial, callback(result, arguments)
+dbify.serial.create(serial, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
