@@ -14,10 +14,10 @@ end, ...)
 
 ---
 
-### ━ dbify.character.add()
-##### @Objective: Adds a new character.
+### ━ dbify.character.create()
+##### @Objective: Creates a new character.
 ```lua
-dbify.character.add(character, callback(characterID, arguments)
+dbify.character.create(character, callback(characterID, arguments)
     print(tostring(characterID))
     print(toJSON(arguments))
 end, ...)
