@@ -12,7 +12,12 @@ end, ...)
 ### ━ dbify.mysql.table.fetchContents()
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
-dbify.mysql.table.fetchContents(tableName, callback(result, arguments)
+dbify.mysql.table.fetchContents(tableName, {
+    --These are key datas to be used for the condition query
+    {key_columnName1, key_columnValue1},
+    {key_columnName2, key_columnValue2},
+    ...
+}, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
 end, ...)
