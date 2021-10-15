@@ -1,18 +1,7 @@
-### ━ dbify.mysql.table.isValid()
-##### @Objective: Validates the existence of a MySQL table.
+### ━ dbify.character.fetchAll()
+##### @Objective: Fetches all existing characters.
 ```lua
-dbify.mysql.table.isValid(tableName, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
-```
-
----
-
-### ━ dbify.mysql.table.fetchContents()
-##### @Objective: Fetches complete contents of a valid MySQL table.
-```lua
-dbify.mysql.table.fetchContents(tableName, {
+dbify.character.fetchAll({
     --These are key datas to be used for the condition query (Optional)
     {key_columnName1, key_columnValue1},
     {key_columnName2, key_columnValue2},
@@ -25,10 +14,21 @@ end, ...)
 
 ---
 
-### ━ dbify.mysql.column.isValid()
-##### @Objective: Validates the existence of column of a valid MySQL table.
+### ━ dbify.character.create()
+##### @Objective: Creates a new character.
 ```lua
-dbify.mysql.column.isValid(tableName, columnName, callback(result, arguments)
+dbify.character.create(character, callback(characterID, arguments)
+    print(tostring(characterID))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.character.delete()
+##### @Objective: Deletes an existing character.
+```lua
+dbify.character.delete(characterID, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
@@ -36,40 +36,13 @@ end, ...)
 
 ---
 
-### ━ dbify.mysql.column.areValid()
-##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
+### ━ dbify.character.setData()
+##### @Objective: Sets character datas of a valid character.
 ```lua
-dbify.mysql.column.areValid(tableName, columns, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
-```
-
----
-
-### ━ dbify.mysql.column.delete()
-##### @Objective: Deletes columns of a valid MySQL table.
-```lua
-dbify.mysql.column.delete(tableName, columns, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
-```
-
----
-
-### ━ dbify.mysql.data.set()
-##### @Objective: Sets column datas of a valid MySQL table & columns.
-```lua
-dbify.mysql.data.set(tableName, {
-    --These are column datas to be updated
-    {data_columnName1, data_columnValue1},
-    {data_columnName2, data_columnValue2},
-    ...
-}, {
-    --These are key datas to be used for the condition query
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
+dbify.character.setData(characterID, {
+    --These are character datas to be updated
+    {dataName1, dataValue1},
+    {dataName2, dataValue2},
     ...
 }, callback(result, arguments)
     print(tostring(result))
@@ -79,20 +52,15 @@ end, ...)
 
 ---
 
-### ━ dbify.mysql.data.get()
-##### @Objective: Retrieves column datas of a valid MySQL table.
+### ━ dbify.character.getData()
+##### @Objective: Retrieves character datas of a valid character.
 ```lua
-dbify.db.data.get(tableName, {
-    --These are column datas to be retrieved
-    data_columnName1,
-    data_columnName2,
+dbify.character.getData(characterID, {
+    --These are character datas to be retrieved
+    dataName1,
+    dataName2,
     ...
-}, {
-    --These are key datas to be used for the condition query
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
-    ...
-}, isSoloFetch, callback(result, arguments)
+}, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
 end, ...)
