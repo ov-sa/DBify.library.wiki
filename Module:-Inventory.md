@@ -21,7 +21,7 @@ dbify.inventory.ensureItems({
     --These are items to be ensured
     [itemName1] = true,
     [itemName2] = true,
-    [itemName3] = true
+    ...
 }, callback(inventoryID, arguments)
     print(tostring(inventoryID))
     print(toJSON(arguments))
@@ -91,6 +91,7 @@ dbify.inventory.item.add = function(inventoryID, {
     --These are items to be added
     {itemName1, itemCount1},
     {itemName2, itemCount2},
+    ...
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
