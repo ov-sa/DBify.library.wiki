@@ -47,6 +47,17 @@ end, ...)
 
 ---
 
+### ━ dbify.mysql.column.delete()
+##### @Objective: Deletes columns of a valid MySQL table.
+```lua
+dbify.mysql.column.delete(tableName, columns, callback(result, arguments)
+    print(tostring(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
 ### ━ dbify.mysql.data.set()
 ##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
