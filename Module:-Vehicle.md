@@ -17,7 +17,7 @@ end, ...)
 ### ━ dbify.vehicle.create()
 ##### @Objective: Creates a new vehicle.
 ```lua
-dbify.vehicle.create(vehicle, callback(vehicleID, arguments)
+dbify.vehicle.create(callback(vehicleID, arguments)
     print(tostring(vehicleID))
     print(toJSON(arguments))
 end, ...)
