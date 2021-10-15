@@ -17,7 +17,7 @@ end, ...)
 ### ━ dbify.character.create()
 ##### @Objective: Creates a new character.
 ```lua
-dbify.character.create(character, callback(characterID, arguments)
+dbify.character.create(callback(characterID, arguments)
     print(tostring(characterID))
     print(toJSON(arguments))
 end, ...)
