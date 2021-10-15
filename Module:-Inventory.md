@@ -113,3 +113,24 @@ dbify.inventory.item.remove(inventoryID, {
     print(toJSON(arguments))
 end, ...)
 ```
+
+---
+
+### ━ dbify.inventory.item.setData()
+##### @Objective: Sets item datas of an ensured item.
+```lua
+dbify.inventory.item.setData(inventoryID, {
+    --These are items to be updated
+    itemName1,
+    itemName2,
+    ...
+}, {
+    --These are item datas to be updated
+    {dataName1, dataValue1},
+    {dataName2, dataValue2},
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
