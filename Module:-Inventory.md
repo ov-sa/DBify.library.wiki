@@ -1,7 +1,7 @@
-### ━ dbify.character.fetchAll()
-##### @Objective: Fetches all existing characters.
+### ━ dbify.inventory.fetchAll()
+##### @Objective: Fetches all existing inventories.
 ```lua
-dbify.character.fetchAll({
+dbify.inventory.fetchAll({
     --These are key datas to be used for the condition query (Optional)
     {key_columnName1, key_columnValue1},
     {key_columnName2, key_columnValue2},
@@ -14,21 +14,21 @@ end, ...)
 
 ---
 
-### ━ dbify.character.create()
-##### @Objective: Creates a new character.
+### ━ dbify.inventory.create()
+##### @Objective: Creates a new inventory.
 ```lua
-dbify.character.create(character, callback(characterID, arguments)
-    print(tostring(characterID))
+dbify.inventory.create(inventory, callback(inventoryID, arguments)
+    print(tostring(inventoryID))
     print(toJSON(arguments))
 end, ...)
 ```
 
 ---
 
-### ━ dbify.character.delete()
-##### @Objective: Deletes an existing character.
+### ━ dbify.inventory.delete()
+##### @Objective: Deletes an existing inventory.
 ```lua
-dbify.character.delete(characterID, callback(result, arguments)
+dbify.inventory.delete(inventoryID, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
@@ -36,11 +36,11 @@ end, ...)
 
 ---
 
-### ━ dbify.character.setData()
-##### @Objective: Sets character datas of a valid character.
+### ━ dbify.inventory.setData()
+##### @Objective: Sets inventory datas of a valid inventory.
 ```lua
-dbify.character.setData(characterID, {
-    --These are character datas to be updated
+dbify.inventory.setData(inventoryID, {
+    --These are inventory datas to be updated
     {dataName1, dataValue1},
     {dataName2, dataValue2},
     ...
@@ -52,11 +52,11 @@ end, ...)
 
 ---
 
-### ━ dbify.character.getData()
-##### @Objective: Retrieves character datas of a valid character.
+### ━ dbify.inventory.getData()
+##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
-dbify.character.getData(characterID, {
-    --These are character datas to be retrieved
+dbify.inventory.getData(inventoryID, {
+    --These are inventory datas to be retrieved
     dataName1,
     dataName2,
     ...
