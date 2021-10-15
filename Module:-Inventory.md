@@ -134,3 +134,24 @@ dbify.inventory.item.setData(inventoryID, {
     print(toJSON(arguments))
 end, ...)
 ```
+
+---
+
+### ━ dbify.inventory.item.getData()
+##### @Objective: Retrieves item datas of an ensured item.
+```lua
+dbify.inventory.item.setData(inventoryID, {
+    --These are items to be updated
+    itemName1,
+    itemName2,
+    ...
+}, {
+    --These are item datas to be retrieved
+    dataName1,
+    dataName2
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
