@@ -33,7 +33,7 @@ end, ...)
 ### ━ dbify.inventory.create()
 ##### @Objective: Creates a new inventory.
 ```lua
-dbify.inventory.create(inventory, callback(inventoryID, arguments)
+dbify.inventory.create(callback(inventoryID, arguments)
     print(tostring(inventoryID))
     print(toJSON(arguments))
 end, ...)
