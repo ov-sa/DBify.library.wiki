@@ -14,6 +14,22 @@ end, ...)
 
 ---
 
+### ━ dbify.inventory.ensureItems()
+##### @Objective: Ensures/Whitelists inventory's items.
+```lua
+dbify.inventory.ensureItems({
+    --These are items to be ensured
+    ["helmet"] = true,
+    ["vest"] = true,
+    ["backpack"] = true
+}, callback(inventoryID, arguments)
+    print(tostring(inventoryID))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
 ### ━ dbify.inventory.create()
 ##### @Objective: Creates a new inventory.
 ```lua
