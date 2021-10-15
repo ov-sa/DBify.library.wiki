@@ -116,8 +116,50 @@ end, ...)
 
 ---
 
+### ━ dbify.inventory.item.setProperty ()
+##### @Objective: Sets item properties of ensured items.
+```lua
+dbify.inventory.item.setProperty(inventoryID, {
+    --These are items whose properties are to be updated
+    itemName1,
+    itemName2,
+    ...
+}, {
+    --These are item properties to be updated
+    {propertyName1, propertyValue1},
+    {propertyName1, propertyValue1},
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.inventory.item.getProperty()
+##### @Objective: Retrieves item properties of ensured items.
+```lua
+dbify.inventory.item.getProperty(inventoryID, {
+    --These are items whose properties are to be retrieved
+    itemName1,
+    itemName2,
+    ...
+}, {
+    --These are item properties to be retrieved
+    propertyName1,
+    propertyName2,
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
 ### ━ dbify.inventory.item.setData()
-##### @Objective: Sets item datas of an ensured item.
+##### @Objective: Sets item datas of ensured items.
 ```lua
 dbify.inventory.item.setData(inventoryID, {
     --These are items whose datas are to be updated
@@ -138,7 +180,7 @@ end, ...)
 ---
 
 ### ━ dbify.inventory.item.getData()
-##### @Objective: Retrieves item datas of an ensured item.
+##### @Objective: Retrieves item datas of ensured items.
 ```lua
 dbify.inventory.item.getData(inventoryID, {
     --These are items whose datas are to be retrieved
@@ -148,7 +190,7 @@ dbify.inventory.item.getData(inventoryID, {
 }, {
     --These are item datas to be retrieved
     dataName1,
-    dataName2
+    dataName2,
     ...
 }, callback(result, arguments)
     print(toJSON(result))
