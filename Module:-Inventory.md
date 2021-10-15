@@ -97,3 +97,19 @@ dbify.inventory.item.add(inventoryID, {
     print(toJSON(arguments))
 end, ...)
 ```
+
+---
+
+### ━ dbify.inventory.item.remove()
+##### @Objective: Removes an ensured item from a valid inventory.
+```lua
+dbify.inventory.item.remove(inventoryID, {
+    --These are items to be added
+    {itemName1, itemCount1},
+    {itemName2, itemCount2},
+    ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
