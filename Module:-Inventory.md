@@ -15,7 +15,7 @@ end, ...)
 ---
 
 ### ━ dbify.inventory.ensureItems()
-##### @Objective: Ensures/Whitelists inventory items.
+##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
 dbify.inventory.ensureItems({
     --These are items to be ensured
@@ -87,7 +87,7 @@ end, ...)
 ### ━ dbify.inventory.item.add()
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
-dbify.inventory.item.add = function(inventoryID, {
+dbify.inventory.item.add(inventoryID, {
     --These are items to be added
     {itemName1, itemCount1},
     {itemName2, itemCount2},
