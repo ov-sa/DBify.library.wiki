@@ -104,7 +104,7 @@ end, ...)
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
 dbify.inventory.item.remove(inventoryID, {
-    --These are items to be added
+    --These are items to be removed
     {itemName1, itemCount1},
     {itemName2, itemCount2},
     ...
