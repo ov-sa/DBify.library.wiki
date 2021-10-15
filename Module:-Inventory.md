@@ -120,7 +120,7 @@ end, ...)
 ##### @Objective: Sets item datas of an ensured item.
 ```lua
 dbify.inventory.item.setData(inventoryID, {
-    --These are items to be updated
+    --These are items whose datas are to be updated
     itemName1,
     itemName2,
     ...
@@ -141,7 +141,7 @@ end, ...)
 ##### @Objective: Retrieves item datas of an ensured item.
 ```lua
 dbify.inventory.item.getData(inventoryID, {
-    --These are items to be updated
+    --These are items whose datas are to be retrieved
     itemName1,
     itemName2,
     ...
