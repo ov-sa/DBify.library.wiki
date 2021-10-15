@@ -15,13 +15,13 @@ end, ...)
 ---
 
 ### ━ dbify.inventory.ensureItems()
-##### @Objective: Ensures/Whitelists inventory's items.
+##### @Objective: Ensures/Whitelists inventory items.
 ```lua
 dbify.inventory.ensureItems({
     --These are items to be ensured
-    ["helmet"] = true,
-    ["vest"] = true,
-    ["backpack"] = true
+    [itemName1] = true,
+    [itemName2] = true,
+    [itemName3] = true
 }, callback(inventoryID, arguments)
     print(tostring(inventoryID))
     print(toJSON(arguments))
@@ -76,6 +76,21 @@ dbify.inventory.getData(inventoryID, {
     dataName1,
     dataName2,
     ...
+}, callback(result, arguments)
+    print(toJSON(result))
+    print(toJSON(arguments))
+end, ...)
+```
+
+---
+
+### ━ dbify.inventory.item.add()
+##### @Objective: Adds an ensured item into a valid inventory.
+```lua
+dbify.inventory.item.add = function(inventoryID, {
+    --These are items to be added
+    {itemName1, itemCount1},
+    {itemName2, itemCount2},
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
