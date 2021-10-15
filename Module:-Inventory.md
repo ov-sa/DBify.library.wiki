@@ -116,7 +116,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.item.setProperty ()
+### ━ dbify.inventory.item.setProperty()
 ##### @Objective: Sets item properties of ensured items.
 ```lua
 dbify.inventory.item.setProperty(inventoryID, {
