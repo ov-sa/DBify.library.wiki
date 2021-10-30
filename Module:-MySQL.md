@@ -82,7 +82,7 @@ end, ...)
 ### ━ dbify.mysql.data.get()
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
-dbify.db.data.get(tableName, {
+dbify.mysql.data.get(tableName, {
     --These are column datas to be retrieved
     data_columnName1,
     data_columnName2,
