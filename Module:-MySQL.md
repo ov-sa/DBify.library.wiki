@@ -40,9 +40,9 @@ end, ...)
 ##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
 dbify.mysql.column.areValid(tableName, {
-    --These are columns to be validated
-    data_columnName1,
-    data_columnName2,
+    --These are columns names to be validated
+    columnName1,
+    columnName2,
     ...
 }, callback(result, arguments)
     print(tostring(result))
@@ -55,7 +55,12 @@ end, ...)
 ### ━ dbify.mysql.column.delete()
 ##### @Objective: Deletes columns of a valid MySQL table.
 ```lua
-dbify.mysql.column.delete(tableName, columns, callback(result, arguments)
+dbify.mysql.column.delete(tableName, {
+    --These are columns names to be deleted
+    columnName1,
+    columnName2,
+    ...
+}, callback(result, arguments)
     print(tostring(result))
     print(toJSON(arguments))
 end, ...)
