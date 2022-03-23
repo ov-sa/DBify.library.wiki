@@ -22,8 +22,8 @@ dbify.inventory.ensureItems({
     [itemName1] = true,
     [itemName2] = true,
     ...
-}, callback(inventoryID, arguments)
-    print(tostring(inventoryID))
+}, callback(result, arguments)
+    print(tostring(result))
     print(toJSON(arguments))
 end, ...)
 ```
