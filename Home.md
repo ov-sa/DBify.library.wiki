@@ -28,7 +28,7 @@
 Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
 
 ```lua
---Declare it globally only once in either of the server-sided script
+--Declare it globally only once
 assetify.execOnModuleLoad(function()
     assetify.loadModule("DBify_Library", {"shared", "server"})
 end)
