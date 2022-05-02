@@ -38,7 +38,7 @@ loadstring(exports.dbify_library:fetchImports())()
 
 Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings.
 ```lua
-syncAccount = true,
+syncAccount = true
 syncSerial = true
 ```
 
