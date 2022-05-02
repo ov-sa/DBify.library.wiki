@@ -4,7 +4,7 @@
 
 1. Head over to [Assetify's Releases](https://github.com/ov-sa/Assetify-Library/releases) and install the latest build (If you haven't).
 2. Head over to [DBify's Releases](https://github.com/ov-sa/DBify-Library/releases) and download the latest build.
-3. Drag and drop the **module** folder into your `assetify_library/files/assets` after unzipping.
+3. Drag and drop the **module** folder into your `YourMTAFolder/server/mods/deathmatch/resources/[Library]/assetify_library/files/assets` after unzipping.
 4. Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify your MySQL credentials.
     ```lua
     credentials = {
@@ -17,7 +17,7 @@
     }
     ```
 5. Add `"DBify_Library"` into `assetify_library/files/assets/module/manifest.json`.
-6. Restart `assetify_library` to load the module.
+6. Type `restart assetify_library` to load the module.
 7. Presuming you have installed the library, this page guides you on how to get started with the framework!
 8. Initialize **DBify's** module within the resource you want to use it.
 
