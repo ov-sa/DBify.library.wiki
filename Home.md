@@ -28,8 +28,10 @@
 Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
 
 ```lua
---Declare it globally only once in either of the server sided
-loadstring(exports.dbify_library:fetchImports())()
+--Declare it globally only once in either of the server-sided script
+assetify.execOnModuleLoad(function()
+    assetify.loadModule("DBify_Library", {"shared", "server"})
+end)
 ```
 
 ---
