@@ -2,11 +2,12 @@
 
 ## ━ How to get started?
 
-1. Head over to [DBify's Releases](https://github.com/ov-sa/DBify-Library/releases) and download the latest build.
-2. Drag and drop the **\[Library\]** folder into your `YourMTAFolder\server\mods\deathmatch\resources` after unzipping.
-3. Head over to `dbify_library/settings/server.lua` and modify your MySQL credentials within the `dbSettings`.
+1. Head over to [Assetify's Releases](https://github.com/ov-sa/Assetify-Library/releases) and install the latest build (If you haven't).
+2. Head over to [DBify's Releases](https://github.com/ov-sa/DBify-Library/releases) and download the latest build.
+3. Drag and drop the **module** folder into your `assetify_library/files/assets` after unzipping.
+4. Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify your MySQL credentials.
     ```lua
-    dbSettings = {
+    credentials = {
         username = "",
         password = "",
         database = "",
@@ -15,10 +16,10 @@
         options = ""
     }
     ```
-4. Type `refresh` in the console to load the library.
-5. Type `start dbify_library` in the console and the library shall be successfully started. [**Note: Make sure this library should be started prior to scripts using it**]
-6. Presuming you have installed the library, this page guides you on how to get started with the framework!
-7. Initialize **DBify's** module within the resource you want to use it.
+5. Add `"DBify_Library"` into `assetify_library/files/assets/module/manifest.json`.
+6. Restart `assetify_library` to load the module.
+7. Presuming you have installed the library, this page guides you on how to get started with the framework!
+8. Initialize **DBify's** module within the resource you want to use it.
 
 ---
 
@@ -27,7 +28,7 @@
 Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
 
 ```lua
---Declare it globally only once
+--Declare it globally only once in either of the server sided
 loadstring(exports.dbify_library:fetchImports())()
 ```
 
@@ -35,13 +36,10 @@ loadstring(exports.dbify_library:fetchImports())()
 
 ## ━ How to turn off auto Account/Serial synchronization?
 
-Head over to `dbify_library/settings/server.lua` and modify synchronization settings within the `syncSettings`.
+Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings.
 ```lua
-syncSettings = {
-    syncAccounts = true,
-    syncSerials = true
-}
-
+syncAccount = true,
+syncSerial = true
 ```
 
 ---
