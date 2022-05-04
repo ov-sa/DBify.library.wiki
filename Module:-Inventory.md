@@ -132,7 +132,7 @@ dbify.inventory.item.setProperty(inventoryID, {
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
-end, ...)
+end, ..., cloneTable)
 ```
 
 ---
@@ -153,7 +153,7 @@ dbify.inventory.item.getProperty(inventoryID, {
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
-end, ...)
+end, ..., cloneTable)
 ```
 
 ---
@@ -174,7 +174,7 @@ dbify.inventory.item.setData(inventoryID, {
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
-end, ...)
+end, ..., cloneTable)
 ```
 
 ---
@@ -195,5 +195,5 @@ dbify.inventory.item.getData(inventoryID, {
 }, callback(result, arguments)
     print(toJSON(result))
     print(toJSON(arguments))
-end, ...)
+end, ..., cloneTable)
 ```
