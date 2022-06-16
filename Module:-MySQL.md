@@ -199,4 +199,22 @@ local bool: state = dbify.mysql.data.get(
   function: callback(table: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.mysql.data.get(
+  thread: self,
+  string: tableName,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+    ...
+  },
+  bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
+  ~: ...arguments
+))
 ```
