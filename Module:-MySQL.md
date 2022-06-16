@@ -34,7 +34,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
 local bool: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
-    --These are conditional datas used for the query (Optional)
+    --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
     ...
   },
@@ -47,7 +47,7 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
   thread: self,
   string: tableName,
   table: {
-    --These are conditional datas used for the query (Optional)
+    --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
     ...
   },
@@ -142,20 +142,22 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
 ### ━ dbify.mysql.data.set() (Server)
 ##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
-dbify.mysql.data.set(tableName, {
-    --These are column datas to be updated
-    {data_columnName1, data_columnValue1},
-    {data_columnName2, data_columnValue2},
+--Syntax #1:
+local bool: state = dbify.mysql.data.set(
+  string: tableName,
+  table: {
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
     ...
-}, {
-    --These are key datas to be used for the condition query
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
+  },
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
 ```
 
 ---
@@ -169,7 +171,7 @@ dbify.mysql.data.get(tableName, {
     data_columnName2,
     ...
 }, {
-    --These are key datas to be used for the condition query
+    --These are conditional datas used for the query (Optional)
     {key_columnName1, key_columnValue1},
     {key_columnName2, key_columnValue2},
     ...
