@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-This module provides a custom inventory management interface to integrate w/ your resources. For servers such as `DayZ`, `Roleplay`, `RPG` proper inventory management is essentially needed, since the gamemode is centralized on it.
+This module provides a custom inventory management interface to integrate w/ your resources. For servers such as `DayZ`, `Roleplay`, `RPG` efficient & reliable inventory management is essentially needed, since the gamemode is centralized on it.
 
 ## ━ APIs
 
