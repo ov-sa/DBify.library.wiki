@@ -5,7 +5,7 @@ This module aims at providing `Sequelize` (ORM) inspired efficient & reliable My
 ## ━ APIs
 
 > ### ⚠️ Disclaimer:
-> **Syntax #2 should only be used in conjunction w/ [Thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
 
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
