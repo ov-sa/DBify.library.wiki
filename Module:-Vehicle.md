@@ -1,4 +1,4 @@
-### ━ dbify.vehicle.fetchAll()
+### ━ dbify.vehicle.fetchAll() (Server)
 ##### @Objective: Fetches all existing vehicles.
 ```lua
 dbify.vehicle.fetchAll({
@@ -14,7 +14,7 @@ end, ...)
 
 ---
 
-### ━ dbify.vehicle.create()
+### ━ dbify.vehicle.create() (Server)
 ##### @Objective: Creates a new vehicle.
 ```lua
 dbify.vehicle.create(callback(vehicleID, arguments)
@@ -25,7 +25,7 @@ end, ...)
 
 ---
 
-### ━ dbify.vehicle.delete()
+### ━ dbify.vehicle.delete() (Server)
 ##### @Objective: Deletes an existing vehicle.
 ```lua
 dbify.vehicle.delete(vehicleID, callback(result, arguments)
@@ -36,7 +36,7 @@ end, ...)
 
 ---
 
-### ━ dbify.vehicle.setData()
+### ━ dbify.vehicle.setData() (Server)
 ##### @Objective: Sets vehicle datas of a valid vehicle.
 ```lua
 dbify.vehicle.setData(vehicleID, {
@@ -52,7 +52,7 @@ end, ...)
 
 ---
 
-### ━ dbify.vehicle.getData()
+### ━ dbify.vehicle.getData() (Server)
 ##### @Objective: Retrieves vehicle datas of a valid vehicle.
 ```lua
 dbify.vehicle.getData(vehicleID, {
