@@ -170,15 +170,29 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
 ### ━ dbify.inventory.item.remove() (Server)
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
-dbify.inventory.item.remove(inventoryID, {
-    --These are items to be removed
-    {itemName1, itemCount1},
-    {itemName2, itemCount2},
+--Syntax #1:
+local bool: state = dbify.inventory.item.remove(
+  int: inventoryID,
+  table: {
+    --These are items that has to be removed from the inventory w/ respective counts
+    {string: itemName, int: itemCount},
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are items that has to be removed from the inventory w/ respective counts
+    {string: itemName, int: itemCount},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
