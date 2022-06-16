@@ -1,3 +1,12 @@
+## ━ What's the Objective?
+
+This module provides a custom character management interface to integrate w/ your resources. For servers especially Roleplay where one user can create multiple character under their account, this module mainly comes into the play.
+
+## ━ APIs
+
+> ### ⚠️ Disclaimer:
+> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+
 ### ━ dbify.character.fetchAll() (Server)
 ##### @Objective: Fetches all existing characters.
 ```lua
