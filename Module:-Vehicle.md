@@ -54,10 +54,19 @@ local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
 ### ━ dbify.vehicle.delete() (Server)
 ##### @Objective: Deletes an existing vehicle.
 ```lua
-dbify.vehicle.delete(vehicleID, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.vehicle.delete(
+  int: vehicleID,
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.vehicle.delete(
+  thread: self,
+  int: vehicleID,
+  ~: ...arguments
+))
 ```
 
 ---
