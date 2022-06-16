@@ -274,7 +274,6 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.getProper
     string: propertyName,
     ...
   },
-  function: callback(table: result, table: arguments),
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 ))
