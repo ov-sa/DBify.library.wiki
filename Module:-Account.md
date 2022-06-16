@@ -21,6 +21,14 @@ local bool: state = dbify.account.fetchAll(
 )
 
 --Syntax #2:
+local table: result, table: arguments = self:await(dbify.account.fetchAll(
+  thread: self,
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+  },
+  ~: ...arguments
+))
 ```
 
 ---
