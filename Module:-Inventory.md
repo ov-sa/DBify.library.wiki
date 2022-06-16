@@ -1,4 +1,4 @@
-### ━ dbify.inventory.fetchAll()
+### ━ dbify.inventory.fetchAll() (Server)
 ##### @Objective: Fetches all existing inventories.
 ```lua
 dbify.inventory.fetchAll({
@@ -14,7 +14,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.ensureItems()
+### ━ dbify.inventory.ensureItems() (Server)
 ##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
 dbify.inventory.ensureItems({
@@ -30,7 +30,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.create()
+### ━ dbify.inventory.create() (Server)
 ##### @Objective: Creates a new inventory.
 ```lua
 dbify.inventory.create(callback(inventoryID, arguments)
@@ -41,7 +41,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.delete()
+### ━ dbify.inventory.delete() (Server)
 ##### @Objective: Deletes an existing inventory.
 ```lua
 dbify.inventory.delete(inventoryID, callback(result, arguments)
@@ -52,7 +52,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.setData()
+### ━ dbify.inventory.setData() (Server)
 ##### @Objective: Sets inventory datas of a valid inventory.
 ```lua
 dbify.inventory.setData(inventoryID, {
@@ -68,7 +68,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.getData()
+### ━ dbify.inventory.getData() (Server)
 ##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
 dbify.inventory.getData(inventoryID, {
@@ -84,7 +84,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.item.add()
+### ━ dbify.inventory.item.add() (Server)
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
 dbify.inventory.item.add(inventoryID, {
@@ -100,7 +100,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.item.remove()
+### ━ dbify.inventory.item.remove() (Server)
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
 dbify.inventory.item.remove(inventoryID, {
@@ -116,7 +116,7 @@ end, ...)
 
 ---
 
-### ━ dbify.inventory.item.setProperty()
+### ━ dbify.inventory.item.setProperty() (Server)
 ##### @Objective: Sets item properties of ensured items.
 ```lua
 dbify.inventory.item.setProperty(inventoryID, {
@@ -137,7 +137,7 @@ end, ..., cloneTable)
 
 ---
 
-### ━ dbify.inventory.item.getProperty()
+### ━ dbify.inventory.item.getProperty() (Server)
 ##### @Objective: Retrieves item properties of ensured items.
 ```lua
 dbify.inventory.item.getProperty(inventoryID, {
@@ -158,7 +158,7 @@ end, ..., cloneTable)
 
 ---
 
-### ━ dbify.inventory.item.setData()
+### ━ dbify.inventory.item.setData() (Server)
 ##### @Objective: Sets item datas of ensured items.
 ```lua
 dbify.inventory.item.setData(inventoryID, {
@@ -179,7 +179,7 @@ end, ..., cloneTable)
 
 ---
 
-### ━ dbify.inventory.item.getData()
+### ━ dbify.inventory.item.getData() (Server)
 ##### @Objective: Retrieves item datas of ensured items.
 ```lua
 dbify.inventory.item.getData(inventoryID, {
