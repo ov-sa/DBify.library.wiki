@@ -140,15 +140,28 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 ### ━ dbify.inventory.item.add() (Server)
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
-dbify.inventory.item.add(inventoryID, {
-    --These are items to be added
-    {itemName1, itemCount1},
-    {itemName2, itemCount2},
+--Syntax #1:
+local bool: state = dbify.inventory.getData(
+  int: inventoryID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+local bool: state = dbify.inventory.item.add(
+  int: inventoryID,
+  {
+    --These are item w/ respective count that has to be added
+    {string: itemName, int: itemCount},
+    ...
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
 ```
 
 ---
