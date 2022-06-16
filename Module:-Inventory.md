@@ -60,10 +60,19 @@ local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
 ### ━ dbify.inventory.delete() (Server)
 ##### @Objective: Deletes an existing inventory.
 ```lua
-dbify.inventory.delete(inventoryID, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.inventory.delete(
+  int: inventoryID,
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.delete(
+  thread: self,
+  int: inventoryID,
+  ~: ...arguments
+))
 ```
 
 ---
