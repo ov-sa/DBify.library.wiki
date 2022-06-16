@@ -1,4 +1,4 @@
-### ━ dbify.account.fetchAll()
+### ━ dbify.account.fetchAll() (Server)
 ##### @Objective: Fetches all existing accounts.
 ```lua
 dbify.account.fetchAll({
@@ -14,7 +14,7 @@ end, ...)
 
 ---
 
-### ━ dbify.account.create()
+### ━ dbify.account.create() (Server)
 ##### @Objective: Creates a new account.
 ```lua
 dbify.account.create(accountName, callback(result, arguments)
@@ -25,7 +25,7 @@ end, ...)
 
 ---
 
-### ━ dbify.account.delete()
+### ━ dbify.account.delete() (Server)
 ##### @Objective: Deletes an existing account.
 ```lua
 dbify.account.delete(accountName, callback(result, arguments)
@@ -36,7 +36,7 @@ end, ...)
 
 ---
 
-### ━ dbify.account.setData()
+### ━ dbify.account.setData() (Server)
 ##### @Objective: Sets account datas of a valid account.
 ```lua
 dbify.account.setData(accountName, {
@@ -52,7 +52,7 @@ end, ...)
 
 ---
 
-### ━ dbify.account.getData()
+### ━ dbify.account.getData() (Server)
 ##### @Objective: Retrieves account datas of a valid account.
 ```lua
 dbify.account.getData(accountName, {
