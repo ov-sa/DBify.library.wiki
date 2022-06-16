@@ -1,3 +1,12 @@
+## ━ What's the Objective?
+
+This module provides a custom vehicle management interface to integrate w/ your resources. For servers such as `Roleplay`, `RPG`, `Arenas` where saving vehicle makes sense, this module comes into the play.
+
+## ━ APIs
+
+> ### ⚠️ Disclaimer:
+> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+
 ### ━ dbify.vehicle.fetchAll() (Server)
 ##### @Objective: Fetches all existing vehicles.
 ```lua
