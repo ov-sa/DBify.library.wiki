@@ -3,10 +3,19 @@
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
-dbify.mysql.table.isValid(tableName, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: result = dbify.mysql.table.isValid(
+  string: tableName,
+  function: callback(result, arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result = dbify.mysql.table.isValid(
+  string: tableName,
+  function: callback(result, arguments),
+  ~: ...arguments
+)
 ```
 
 ---
