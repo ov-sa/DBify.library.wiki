@@ -261,7 +261,7 @@ local bool: state = dbify.inventory.item.getProperty(
 )
 
 --Syntax #2:
-local bool: result, table: arguments = self:await(dbify.inventory.item.getProperty(
+local table: result, table: arguments = self:await(dbify.inventory.item.getProperty(
   thread: self,
   int: inventoryID,
   table: {
