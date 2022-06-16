@@ -86,7 +86,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
 local bool: state = dbify.mysql.column.areValid(
   string: tableName,
   table: {
-    --These are columns names to be validated
+    --These are column names that has to be validated
     string: columnName,
     ...
   },
@@ -99,7 +99,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
   thread: self,
   string: tableName,
   table: {
-    --These are columns names to be validated
+    --These are column names that has to be validated
     string: columnName,
     ...
   },
@@ -112,15 +112,19 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
 ### ━ dbify.mysql.column.delete()
 ##### @Objective: Deletes columns of a valid MySQL table.
 ```lua
-dbify.mysql.column.delete(tableName, {
-    --These are columns names to be deleted
-    columnName1,
-    columnName2,
+--Syntax #1:
+local bool: state = dbify.mysql.column.delete(
+  string: tableName,
+  table: {
+    --These are column names that has to be deleted
+    columnName,
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(result, arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
 ```
 
 ---
