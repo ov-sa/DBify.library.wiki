@@ -84,8 +84,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.delete(
 local bool: state = dbify.inventory.setData(
   int: inventoryID,
   table: {
-    --These are columns that has to be updated w/ their respective values
-    {string: columnName, ~: columnValue},
+    --These are datas that has to be updated w/ their respective values
+    {string: dataName, ~: dataValue},
     ...
   },
   function: callback(bool: result, table: arguments),
@@ -97,8 +97,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
   thread: self,
   int: inventoryID,
   table: {
-    --These are columns that has to be updated w/ their respective values
-    {string: columnName, ~: columnValue},
+    --These are datas that has to be updated w/ their respective values
+    {string: dataName, ~: dataValue},
     ...
   },
   ~: ...arguments
@@ -114,8 +114,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
 local bool: state = dbify.inventory.getData(
   int: inventoryID,
   table: {
-    --These are columns whose values are to be retrieved
-    string: columnName,
+    --These are datas whose values are to be retrieved
+    string: dataName,
     ...
   },
   function: callback(table: result, table: arguments),
@@ -127,8 +127,8 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
   thread: self,
   int: inventoryID,
   table: {
-    --These are columns whose values are to be retrieved
-    string: columnName,
+    --These are datas whose values are to be retrieved
+    string: dataName,
     ...
   },
   ~: ...arguments
@@ -141,17 +141,6 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
 --Syntax #1:
-local bool: state = dbify.inventory.getData(
-  int: inventoryID,
-  table: {
-    --These are columns whose values are to be retrieved
-    string: columnName,
-    ...
-  },
-  function: callback(table: result, table: arguments),
-  ~: ...arguments
-)
-
 local bool: state = dbify.inventory.item.add(
   int: inventoryID,
   {
