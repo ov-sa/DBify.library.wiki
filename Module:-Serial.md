@@ -106,13 +106,27 @@ local bool: result, table: arguments = self:await(dbify.serial.setData(
 ### ━ dbify.serial.getData() (Server)
 ##### @Objective: Retrieves serial datas of a valid serial.
 ```lua
-dbify.serial.getData(serial, {
-    --These are serial datas to be retrieved
-    dataName1,
-    dataName2,
+--Syntax #1:
+local bool: state = dbify.serial.getData(
+  string: serial,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.serial.getData(
+  thread: self,
+  string: serial,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
