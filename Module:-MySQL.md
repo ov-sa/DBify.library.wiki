@@ -6,7 +6,7 @@
 --Syntax #1:
 local bool: state = dbify.mysql.table.isValid(
   string: tableName,
-  function: callback(result, arguments),
+  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
 
