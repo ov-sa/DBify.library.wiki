@@ -53,10 +53,19 @@ local int: characterID, table: arguments = self:await(dbify.character.create(
 ### ━ dbify.character.delete() (Server)
 ##### @Objective: Deletes an existing character.
 ```lua
-dbify.character.delete(characterID, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.character.delete(
+  int: characterID,
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.character.delete(
+  thread: self,
+  int: characterID,
+  ~: ...arguments
+))
 ```
 
 ---
