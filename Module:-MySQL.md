@@ -12,7 +12,7 @@ local bool: state = dbify.mysql.table.isValid(
 
 --Syntax #2:
 --Note: This syntax should only be used in conjunction w/ thread
-local table: result, table: arguments = self:await(dbify.mysql.table.isValid(
+local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
   thread: self,
   string: tableName,
   ~: ...arguments
@@ -32,7 +32,7 @@ local bool: state = dbify.mysql.table.fetchContents(
     {string: columnName, ~: columnValue},
     ...
   },
-  function: callback(bool: result, table: arguments),
+  function: callback(table: result, table: arguments),
   ~: ...arguments
 )
 
@@ -59,12 +59,18 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
 local bool: state = dbify.mysql.column.isValid(
   string: tableName,
   string: columnName,
-  function: callback(result, arguments),
+  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
 
 --Syntax #2:
 --Note: This syntax should only be used in conjunction w/ thread
+local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
+  thread: self,
+  string: tableName,
+  string: columnName,
+  ~: ...arguments
+))
 ```
 
 ---
