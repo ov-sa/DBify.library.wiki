@@ -29,13 +29,15 @@ local bool: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
     --These are key datas to be used for the condition query (Optional)
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
+    {string: columnName1, ~: columnValue1},
+    {string: columnName2, ~: columnValue2},
     ...
   },
   function: callback(result, arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
 ```
 
 ---
