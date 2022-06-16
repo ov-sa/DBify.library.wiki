@@ -39,9 +39,16 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
 --Syntax #1:
 local bool: state = dbify.account.create(
   string: accountName,
-  function: callback(table: result, table: arguments),
+  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.account.create(
+  thread: self,
+  string: accountName,
+  ~: ...arguments
+))
 ```
 
 ---
