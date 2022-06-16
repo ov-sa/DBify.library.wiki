@@ -214,7 +214,7 @@ local bool: state = dbify.inventory.item.setProperty(
     ...
   },
   function: callback(bool: result, table: arguments),
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
 
@@ -232,7 +232,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
     {string: propertyName, ~: propertyValue},
     ...
   },
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 ))
 ```
@@ -256,9 +256,28 @@ local bool: state = dbify.inventory.item.getProperty(
     ...
   },
   function: callback(table: result, table: arguments),
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.item.getProperty(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are items whose properties are to be retrieved
+    string: itemName,
+    ...
+  },
+  table: {
+    --These are item properties that has to be retrieved for specified items
+    string: propertyName,
+    ...
+  },
+  function: callback(table: result, table: arguments),
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
+  ~: ...arguments
+))
 ```
 
 ---
