@@ -29,8 +29,7 @@ local table: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
     --These are conditional datas used for the query (Optional)
-    {string: columnName1, ~: columnValue1},
-    {string: columnName2, ~: columnValue2},
+    {string: columnName, ~: columnValue},
     ...
   },
   function: callback(bool: result, table: arguments),
@@ -44,8 +43,7 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
   string: tableName,
   table: {
     --These are conditional datas used for the query (Optional)
-    {string: columnName1, ~: columnValue1},
-    {string: columnName2, ~: columnValue2},
+    {string: columnName, ~: columnValue},
     ...
   },
   ~: ...arguments
