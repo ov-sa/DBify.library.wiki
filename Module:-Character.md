@@ -10,6 +10,7 @@ This module provides a custom character management interface to integrate w/ you
 ### ━ dbify.character.fetchAll() (Server)
 ##### @Objective: Fetches all existing characters.
 ```lua
+--Syntax #1:
 local bool: state = dbify.character.fetchAll(
   table: {
     --These are conditional datas that has to be used for the query
