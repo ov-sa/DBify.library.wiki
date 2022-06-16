@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-This module aims at providing `Sequelize` (ORM) inspired efficient & reliable MySQL management. All APIs are in the format of ORM to eliminate the extra hassle & worries regarding [sql-injection](https://www.w3schools.com/sql/sql_injection.asp). Additionally it comes w/ built in **Async/Await** support to avoid callback hells which can be used in conjunction w/ `thread` module!
+This module synchronizes built in MTA accounts w/ MySQL & provides a management interface for integrated w/ your resources. This module can either be used for custom accounts with automated sync disabled or work with correlation with default accounts otherwise. For automated syncing [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-turn-off-auto-accountserial-synchronization)
 
 ## ━ APIs
 
