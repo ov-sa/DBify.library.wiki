@@ -56,10 +56,19 @@ local bool: result, table: arguments = self:await(dbify.account.create(
 ### ━ dbify.account.delete() (Server)
 ##### @Objective: Deletes an existing account.
 ```lua
-dbify.account.delete(accountName, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.account.delete(
+  string: accountName,
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.account.delete(
+  thread: self,
+  string: accountName,
+  ~: ...arguments
+))
 ```
 
 ---
