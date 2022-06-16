@@ -213,9 +213,26 @@ local bool: state = dbify.inventory.item.setProperty(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments,
-  bool: cloneTable
+  bool: cloneTable, --Enablng this forces query to clone the passed table to avoid manipulation on original table
+  ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.item.setProperty(
+  thread: self,
+  int: inventoryID,
+  table: {
+    string: itemName,
+    ...
+  },
+  table: {
+    --These are item properties that has to be updated for specified items w/ their respective values
+    {string: propertyName, ~: propertyValue},
+    ...
+  },
+  bool: cloneTable, --Enablng this forces query to clone the passed table to avoid manipulation on original table
+  ~: ...arguments
+))
 ```
 
 ---
