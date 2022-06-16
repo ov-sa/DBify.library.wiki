@@ -182,18 +182,20 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
 ### ━ dbify.mysql.data.get() (Server)
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
-dbify.mysql.data.get(tableName, {
-    --These are column datas to be retrieved
-    data_columnName1,
-    data_columnName2,
+local bool: state = dbify.mysql.data.get(
+  string: tableName,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, {
-    --These are conditional datas used for the query (Optional)
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
+  },
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
     ...
-}, isSoloFetch, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  bool: isSoloFetch,
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
 ```
