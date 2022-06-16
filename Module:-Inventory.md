@@ -144,7 +144,7 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 local bool: state = dbify.inventory.item.add(
   int: inventoryID,
   table: {
-    --These are items that has to be added to the inventory w/ respective counts
+    --These are items that has to be added to the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -157,7 +157,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
   thread: self,
   int: inventoryID,
   table: {
-    --These are items that has to be added to the inventory w/ respective counts
+    --These are items that has to be added to the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -174,7 +174,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
 local bool: state = dbify.inventory.item.remove(
   int: inventoryID,
   table: {
-    --These are items that has to be removed from the inventory w/ respective counts
+    --These are items that has to be removed from the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -187,7 +187,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
   thread: self,
   int: inventoryID,
   table: {
-    --These are items that has to be removed from the inventory w/ respective counts
+    --These are items that has to be removed from the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -200,20 +200,22 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
 ### ━ dbify.inventory.item.setProperty() (Server)
 ##### @Objective: Sets item properties of ensured items.
 ```lua
-dbify.inventory.item.setProperty(inventoryID, {
-    --These are items whose properties are to be updated
-    itemName1,
-    itemName2,
+--Syntax #1:
+local bool: state = dbify.inventory.item.setProperty(
+  int: inventoryID,
+  table: {
+    string: itemName,
     ...
-}, {
-    --These are item properties to be updated
-    {propertyName1, propertyValue1},
-    {propertyName1, propertyValue1},
+  },
+  table: {
+    --These are item properties that has to be updated for specified items w/ their respective values
+    {string: propertyName, ~: propertyValue},
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ..., cloneTable)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments,
+  bool: cloneTable
+)
 ```
 
 ---
