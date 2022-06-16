@@ -1,3 +1,12 @@
+## ━ What's the Objective?
+
+This module provides a custom inventory management interface to integrate w/ your resources. For servers such as `DayZ`, `Roleplay`, `RPG` proper inventory management is essentially needed, since the gamemode is centralized on it.
+
+## ━ APIs
+
+> ### ⚠️ Disclaimer:
+> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+
 ### ━ dbify.inventory.fetchAll() (Server)
 ##### @Objective: Fetches all existing inventories.
 ```lua
