@@ -80,7 +80,7 @@ local bool: result, table: arguments = self:await(dbify.account.delete(
 local bool: state = dbify.account.setData(
   string: accountName,
   table: {
-    --These are account datas to be updated
+    --These are columns that has to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
