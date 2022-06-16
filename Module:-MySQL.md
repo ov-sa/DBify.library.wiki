@@ -1,4 +1,4 @@
-━ APIs
+## ━ APIs
 
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
