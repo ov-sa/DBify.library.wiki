@@ -143,14 +143,26 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 --Syntax #1:
 local bool: state = dbify.inventory.item.add(
   int: inventoryID,
-  {
-    --These are items that has to be added w/ respective counts
+  table: {
+    --These are items that has to be added to the inventory w/ respective counts
     {string: itemName, int: itemCount},
     ...
   },
   function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.item.add(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are items that has to be added to the inventory w/ respective counts
+    {string: itemName, int: itemCount},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
