@@ -84,8 +84,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.delete(
 local bool: state = dbify.inventory.setData(
   int: inventoryID,
   table: {
-    --These are datas that has to be updated w/ their respective values
-    {string: dataName, ~: dataValue},
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
     ...
   },
   function: callback(bool: result, table: arguments),
@@ -97,8 +97,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
   thread: self,
   int: inventoryID,
   table: {
-    --These are datas that has to be updated w/ their respective values
-    {string: dataName, ~: dataValue},
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
     ...
   },
   ~: ...arguments
@@ -114,8 +114,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
 local bool: state = dbify.inventory.getData(
   int: inventoryID,
   table: {
-    --These are datas whose values are to be retrieved
-    string: dataName,
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
   },
   function: callback(table: result, table: arguments),
@@ -127,8 +127,8 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
   thread: self,
   int: inventoryID,
   table: {
-    --These are datas whose values are to be retrieved
-    string: dataName,
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
   },
   ~: ...arguments
