@@ -82,15 +82,29 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
 ### ━ dbify.mysql.column.areValid() (Server)
 ##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
-dbify.mysql.column.areValid(tableName, {
+--Syntax #1:
+local bool: state = dbify.mysql.column.areValid(
+  string: tableName,
+  table: {
     --These are columns names to be validated
-    columnName1,
-    columnName2,
+    columnName,
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
+  thread: self,
+  string: tableName,
+  table: {
+    --These are columns names to be validated
+    columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
