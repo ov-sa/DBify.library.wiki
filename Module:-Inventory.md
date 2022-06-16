@@ -204,6 +204,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
 local bool: state = dbify.inventory.item.setProperty(
   int: inventoryID,
   table: {
+    --These are items whose properties are to be updated
     string: itemName,
     ...
   },
@@ -213,7 +214,7 @@ local bool: state = dbify.inventory.item.setProperty(
     ...
   },
   function: callback(bool: result, table: arguments),
-  bool: cloneTable, --Enablng this forces query to clone the passed table to avoid manipulation on original table
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
   ~: ...arguments
 )
 
@@ -222,6 +223,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
   thread: self,
   int: inventoryID,
   table: {
+    --These are items whose properties are to be updated
     string: itemName,
     ...
   },
@@ -230,7 +232,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
     {string: propertyName, ~: propertyValue},
     ...
   },
-  bool: cloneTable, --Enablng this forces query to clone the passed table to avoid manipulation on original table
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
   ~: ...arguments
 ))
 ```
@@ -240,20 +242,23 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
 ### ━ dbify.inventory.item.getProperty() (Server)
 ##### @Objective: Retrieves item properties of ensured items.
 ```lua
-dbify.inventory.item.getProperty(inventoryID, {
+--Syntax #1:
+local bool: state = dbify.inventory.item.getProperty(
+  int: inventoryID,
+  table: {
     --These are items whose properties are to be retrieved
-    itemName1,
-    itemName2,
+    string: itemName,
     ...
-}, {
-    --These are item properties to be retrieved
-    propertyName1,
-    propertyName2,
+  },
+  table: {
+    --These are item properties that has to be retrieved for specified items
+    string: propertyName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ..., cloneTable)
+  },
+  function: callback(table: result, table: arguments),
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation on original table
+  ~: ...arguments
+)
 ```
 
 ---
