@@ -76,15 +76,17 @@ local bool: result, table: arguments = self:await(dbify.account.delete(
 ### ━ dbify.account.setData() (Server)
 ##### @Objective: Sets account datas of a valid account.
 ```lua
-dbify.account.setData(accountName, {
+--Syntax #1:
+local bool: state = dbify.account.setData(
+  string: accountName,
+  table: {
     --These are account datas to be updated
-    {dataName1, dataValue1},
-    {dataName2, dataValue2},
+    {string: columnName, ~: columnValue},
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
 ```
 
 ---
