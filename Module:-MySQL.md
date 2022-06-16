@@ -2,6 +2,7 @@
 
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
+> ##### ⚠️ Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 ```lua
 --Syntax #1:
 local bool: state = dbify.mysql.table.isValid(
