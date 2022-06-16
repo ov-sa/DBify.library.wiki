@@ -30,6 +30,7 @@ Add the below code once in either of the server-sided `.lua` script of the resou
 ```lua
 --Declare it globally only once
 loadstring(exports.assetify_library:import("scheduler"))()
+
 assetify.scheduler.execOnModuleLoad(function()
     assetify.loadModule("DBify_Library", {"shared", "server"})
 end)
