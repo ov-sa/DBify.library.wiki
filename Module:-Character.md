@@ -73,15 +73,29 @@ local bool: result, table: arguments = self:await(dbify.character.delete(
 ### ━ dbify.character.setData() (Server)
 ##### @Objective: Sets character datas of a valid character.
 ```lua
-dbify.character.setData(characterID, {
-    --These are character datas to be updated
-    {dataName1, dataValue1},
-    {dataName2, dataValue2},
+--Syntax #1:
+local bool: state = dbify.character.setData(
+  int: characterID,
+  table: {
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.character.setData(
+  thread: self,
+  int: characterID,
+  table: {
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
