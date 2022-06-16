@@ -284,20 +284,41 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getPrope
 ### ━ dbify.inventory.item.setData() (Server)
 ##### @Objective: Sets item datas of ensured items.
 ```lua
-dbify.inventory.item.setData(inventoryID, {
+--Syntax #1:
+local bool: state = dbify.inventory.item.setData(
+  int: inventoryID,
+  table: {
     --These are items whose datas are to be updated
-    itemName1,
-    itemName2,
+    string: itemName,
     ...
-}, {
-    --These are item datas to be updated
-    {dataName1, dataValue1},
-    {dataName2, dataValue2},
+  },
+  table: {
+    --These are item datas that has to be updated for specified items w/ their respective values
+    {string: dataName, ~: dataValue},
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ..., cloneTable)
+  },
+  function: callback(bool: result, table: arguments),
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are items whose datas are to be updated
+    string: itemName,
+    ...
+  },
+  table: {
+    --These are item datas that has to be updated for specified items w/ their respective values
+    {string: dataName, ~: dataValue},
+    ...
+  },
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
+  ~: ...arguments
+))
 ```
 
 ---
