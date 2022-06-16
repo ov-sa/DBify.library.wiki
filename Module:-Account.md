@@ -1,15 +1,26 @@
+## ━ What's the Objective?
+
+This module aims at providing `Sequelize` (ORM) inspired efficient & reliable MySQL management. All APIs are in the format of ORM to eliminate the extra hassle & worries regarding [sql-injection](https://www.w3schools.com/sql/sql_injection.asp). Additionally it comes w/ built in **Async/Await** support to avoid callback hells which can be used in conjunction w/ `thread` module!
+
+## ━ APIs
+
+> ### ⚠️ Disclaimer:
+> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+
 ### ━ dbify.account.fetchAll() (Server)
 ##### @Objective: Fetches all existing accounts.
 ```lua
-dbify.account.fetchAll({
-    --These are key datas to be used for the condition query (Optional)
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
-    ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.account.fetchAll(
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
 ```
 
 ---
