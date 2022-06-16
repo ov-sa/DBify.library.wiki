@@ -36,10 +36,12 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
 ### ━ dbify.account.create() (Server)
 ##### @Objective: Creates a new account.
 ```lua
-dbify.account.create(accountName, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.account.create(
+  string: accountName,
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
 ```
 
 ---
