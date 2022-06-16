@@ -87,6 +87,18 @@ local bool: state = dbify.account.setData(
   function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.account.setData(
+  thread: self,
+  string: accountName,
+  table: {
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
