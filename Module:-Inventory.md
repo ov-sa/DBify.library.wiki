@@ -144,7 +144,7 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 local bool: state = dbify.inventory.item.add(
   int: inventoryID,
   {
-    --These are item w/ respective count that has to be added
+    --These are items that has to be added w/ respective counts
     {string: itemName, int: itemCount},
     ...
   },
