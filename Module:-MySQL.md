@@ -55,10 +55,16 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
 ### ━ dbify.mysql.column.isValid() (Server)
 ##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
-dbify.mysql.column.isValid(tableName, columnName, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.mysql.column.isValid(
+  string: tableName,
+  string: columnName,
+  function: callback(result, arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+--Note: This syntax should only be used in conjunction w/ thread
 ```
 
 ---
