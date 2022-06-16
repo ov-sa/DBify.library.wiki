@@ -110,15 +110,29 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
 ### ━ dbify.inventory.getData() (Server)
 ##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
-dbify.inventory.getData(inventoryID, {
-    --These are inventory datas to be retrieved
-    dataName1,
-    dataName2,
+--Syntax #1:
+local bool: state = dbify.inventory.getData(
+  int: inventoryID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.inventory.getData(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
