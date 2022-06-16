@@ -11,7 +11,7 @@ local bool: result = dbify.mysql.table.isValid(
 )
 
 --Syntax #2:
---Note: This syntax should only be used in conjunction w/ `thread` 
+--Note: This syntax should only be used in conjunction w/ thread
 local bool: result = self:await(dbify.mysql.table.isValid(
   thread: self,
   string: tableName,
