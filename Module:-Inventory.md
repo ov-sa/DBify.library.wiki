@@ -326,18 +326,21 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
 ### ━ dbify.inventory.item.getData() (Server)
 ##### @Objective: Retrieves item datas of ensured items.
 ```lua
-dbify.inventory.item.getData(inventoryID, {
+--Syntax #1:
+local bool: state = dbify.inventory.item.getData(
+  int: inventoryID,
+  table: {
     --These are items whose datas are to be retrieved
-    itemName1,
-    itemName2,
+    string: itemName,
     ...
-}, {
-    --These are item datas to be retrieved
-    dataName1,
-    dataName2,
+  },
+  table: {
+    --These are item datas whose values are to be retrieved
+    string: dataName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ..., cloneTable)
+  },
+  function: callback(table: result, table: arguments),
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
+  ~: ...arguments
+)
 ```
