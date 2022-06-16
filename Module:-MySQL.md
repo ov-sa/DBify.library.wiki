@@ -120,11 +120,21 @@ local bool: state = dbify.mysql.column.delete(
     columnName,
     ...
   },
-  function: callback(result, arguments),
+  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
 
 --Syntax #2:
+local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
+  thread: self,
+  string: tableName,
+  table: {
+    --These are column names that has to be deleted
+    columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
