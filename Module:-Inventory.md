@@ -46,6 +46,17 @@ local bool: state = dbify.inventory.ensureItems(
   function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.inventory.ensureItems(
+  thread: self,
+  table: {
+    --These are items that has to be ensured
+    [string: itemName] = true,
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
