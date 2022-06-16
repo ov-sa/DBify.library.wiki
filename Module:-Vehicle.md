@@ -104,13 +104,27 @@ local bool: result, table: arguments = self:await(dbify.vehicle.setData(
 ### ━ dbify.vehicle.getData() (Server)
 ##### @Objective: Retrieves vehicle datas of a valid vehicle.
 ```lua
-dbify.vehicle.getData(vehicleID, {
-    --These are vehicle datas to be retrieved
-    dataName1,
-    dataName2,
+--Syntax #1:
+local bool: state = dbify.vehicle.getData(
+  int: vehicleID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.vehicle.getData(
+  thread: self,
+  int: vehicleID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
