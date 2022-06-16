@@ -28,7 +28,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
 local bool: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
-    --These are conditional datas used for query (Optional)
+    --These are conditional datas used for the query (Optional)
     {string: columnName1, ~: columnValue1},
     {string: columnName2, ~: columnValue2},
     ...
@@ -38,6 +38,18 @@ local bool: state = dbify.mysql.table.fetchContents(
 )
 
 --Syntax #2:
+--Note: This syntax should only be used in conjunction w/ thread
+local bool: result, table: arguments = self:await(dbify.mysql.table.fetchContents(
+  thread: self,
+  string: tableName,
+  table: {
+    --These are conditional datas used for the query (Optional)
+    {string: columnName1, ~: columnValue1},
+    {string: columnName2, ~: columnValue2},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
