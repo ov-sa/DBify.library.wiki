@@ -1,4 +1,4 @@
-### ━ dbify.serial.fetchAll()
+### ━ dbify.serial.fetchAll() (Server)
 ##### @Objective: Fetches all existing serials.
 ```lua
 dbify.serial.fetchAll({
@@ -14,7 +14,7 @@ end, ...)
 
 ---
 
-### ━ dbify.serial.create()
+### ━ dbify.serial.create() (Server)
 ##### @Objective: Creates a new serial.
 ```lua
 dbify.serial.create(serial, callback(result, arguments)
@@ -25,7 +25,7 @@ end, ...)
 
 ---
 
-### ━ dbify.serial.delete()
+### ━ dbify.serial.delete() (Server)
 ##### @Objective: Deletes an existing serial.
 ```lua
 dbify.serial.delete(serial, callback(result, arguments)
@@ -36,7 +36,7 @@ end, ...)
 
 ---
 
-### ━ dbify.serial.setData()
+### ━ dbify.serial.setData() (Server)
 ##### @Objective: Sets serial datas of a valid serial.
 ```lua
 dbify.serial.setData(serial, {
@@ -52,7 +52,7 @@ end, ...)
 
 ---
 
-### ━ dbify.serial.getData()
+### ━ dbify.serial.getData() (Server)
 ##### @Objective: Retrieves serial datas of a valid serial.
 ```lua
 dbify.serial.getData(serial, {
