@@ -103,13 +103,27 @@ local bool: result, table: arguments = self:await(dbify.character.setData(
 ### ━ dbify.character.getData() (Server)
 ##### @Objective: Retrieves character datas of a valid character.
 ```lua
-dbify.character.getData(characterID, {
-    --These are character datas to be retrieved
-    dataName1,
-    dataName2,
+--Syntax #1:
+local bool: state = dbify.character.getData(
+  int: characterID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.character.getData(
+  thread: self,
+  int: characterID,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
