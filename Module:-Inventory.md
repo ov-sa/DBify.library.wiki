@@ -10,6 +10,7 @@ This module provides a custom inventory management interface to integrate w/ you
 ### ━ dbify.inventory.fetchAll() (Server)
 ##### @Objective: Fetches all existing inventories.
 ```lua
+--Syntax #1:
 local bool: state = dbify.inventory.fetchAll(
   table: {
     --These are conditional datas that has to be used for the query
@@ -35,15 +36,16 @@ local table: result, table: arguments = self:await(dbify.inventory.fetchAll(
 ### ━ dbify.inventory.ensureItems() (Server)
 ##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
-dbify.inventory.ensureItems({
-    --These are items to be ensured
-    [itemName1] = true,
-    [itemName2] = true,
+--Syntax #1:
+local bool: state = dbify.inventory.ensureItems(
+  table: {
+    --These are items that has to be ensured
+    [string: itemName] = true,
     ...
-}, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
 ```
 
 ---
