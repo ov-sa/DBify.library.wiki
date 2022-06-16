@@ -11,11 +11,12 @@ local bool: result = dbify.mysql.table.isValid(
 )
 
 --Syntax #2:
-local bool: result = dbify.mysql.table.isValid(
+local bool: result = self:await(dbify.mysql.table.isValid(
+  thread: self,
   string: tableName,
   function: callback(result, arguments),
   ~: ...arguments
-)
+))
 ```
 
 ---
