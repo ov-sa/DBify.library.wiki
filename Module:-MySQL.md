@@ -87,7 +87,7 @@ local bool: state = dbify.mysql.column.areValid(
   string: tableName,
   table: {
     --These are columns names to be validated
-    columnName,
+    string: columnName,
     ...
   },
   function: callback(bool: result, table: arguments),
@@ -100,7 +100,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
   string: tableName,
   table: {
     --These are columns names to be validated
-    columnName,
+    string: columnName,
     ...
   },
   ~: ...arguments
