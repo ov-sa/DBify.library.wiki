@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-This module aims at providing efficient & reliable Sequelize (ORM) inspired MySQL management. All APIs are in the format of ORM to eliminate the extra hassle & worries regarding query-injection. Additionally it comes w/ built in async/await support to avoid callback hell if used in conjunction w/ `thread` module!
+This module aims at providing `Sequelize` (ORM) inspired efficient & reliable MySQL management. All APIs are in the format of ORM to eliminate the extra hassle & worries regarding query-injection. Additionally it comes w/ built in async/await support to avoid callback hell if used in conjunction w/ `thread` module!
 
 ## ━ APIs
 
