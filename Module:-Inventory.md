@@ -42,10 +42,17 @@ end, ...)
 ### ━ dbify.inventory.create() (Server)
 ##### @Objective: Creates a new inventory.
 ```lua
-dbify.inventory.create(callback(inventoryID, arguments)
-    print(tostring(inventoryID))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.inventory.create(
+  function: callback(int: inventoryID, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
+  thread: self,
+  ~: ...arguments
+))
 ```
 
 ---
