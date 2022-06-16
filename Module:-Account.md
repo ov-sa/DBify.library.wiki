@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-This module synchronizes built in MTA accounts w/ MySQL & provides a management interface to integrate w/ your resources. Module can either be used for custom accounts (Automated sync has to be disabled for this case) or work in correlation with default accounts otherwise (Automated sync has to be enabled for this case). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-turn-off-auto-accountserial-synchronization)
+This module synchronizes built in MTA accounts w/ MySQL & provides a management interface to integrate w/ your resources. Module can either be used for custom accounts (Automated sync has to be disabled for this case) or work in correlation with default accounts otherwise (Automated sync has to be enabled for this case). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-turn-off-auto-accountserial-synchronization).
 
 ## ━ APIs
 
