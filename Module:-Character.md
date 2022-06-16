@@ -26,10 +26,17 @@ local table: result, table: arguments = self:await(dbify.character.fetchAll(
 ### ━ dbify.character.create() (Server)
 ##### @Objective: Creates a new character.
 ```lua
-dbify.character.create(callback(characterID, arguments)
-    print(tostring(characterID))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.character.create(
+  function: callback(int: characterID, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local int: characterID, table: arguments = self:await(dbify.character.create(
+  thread: self,
+  ~: ...arguments
+))
 ```
 
 ---
