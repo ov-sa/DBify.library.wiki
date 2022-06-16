@@ -1,4 +1,4 @@
-### ━ dbify.character.fetchAll()
+### ━ dbify.character.fetchAll() (Server)
 ##### @Objective: Fetches all existing characters.
 ```lua
 dbify.character.fetchAll({
@@ -14,7 +14,7 @@ end, ...)
 
 ---
 
-### ━ dbify.character.create()
+### ━ dbify.character.create() (Server)
 ##### @Objective: Creates a new character.
 ```lua
 dbify.character.create(callback(characterID, arguments)
@@ -25,7 +25,7 @@ end, ...)
 
 ---
 
-### ━ dbify.character.delete()
+### ━ dbify.character.delete() (Server)
 ##### @Objective: Deletes an existing character.
 ```lua
 dbify.character.delete(characterID, callback(result, arguments)
@@ -36,7 +36,7 @@ end, ...)
 
 ---
 
-### ━ dbify.character.setData()
+### ━ dbify.character.setData() (Server)
 ##### @Objective: Sets character datas of a valid character.
 ```lua
 dbify.character.setData(characterID, {
@@ -52,7 +52,7 @@ end, ...)
 
 ---
 
-### ━ dbify.character.getData()
+### ━ dbify.character.getData() (Server)
 ##### @Objective: Retrieves character datas of a valid character.
 ```lua
 dbify.character.getData(characterID, {
