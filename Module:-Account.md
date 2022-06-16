@@ -109,8 +109,8 @@ local bool: result, table: arguments = self:await(dbify.account.setData(
 --Syntax #1:
 local bool: state = dbify.account.getData(
   string: accountName,
-  {
-    --These are account datas to be retrieved
+  table: {
+    --These are columns whose values are to be retrieved
     string: columnName,
     ...
   },
