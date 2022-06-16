@@ -27,10 +27,17 @@ local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
 ### ━ dbify.vehicle.create() (Server)
 ##### @Objective: Creates a new vehicle.
 ```lua
-dbify.vehicle.create(callback(vehicleID, arguments)
-    print(tostring(vehicleID))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.vehicle.create(
+  function: callback(int: vehicleID, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
+  thread: self,
+  ~: ...arguments
+))
 ```
 
 ---
