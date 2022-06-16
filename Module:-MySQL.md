@@ -24,15 +24,18 @@ local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
-dbify.mysql.table.fetchContents(tableName, {
+--Syntax #1:
+local bool: state = dbify.mysql.table.fetchContents(
+  string: tableName,
+  table: {
     --These are key datas to be used for the condition query (Optional)
     {key_columnName1, key_columnValue1},
     {key_columnName2, key_columnValue2},
     ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+  },
+  function: callback(result, arguments),
+  ~: ...arguments
+)
 ```
 
 ---
