@@ -1,15 +1,25 @@
 ### ━ dbify.vehicle.fetchAll() (Server)
 ##### @Objective: Fetches all existing vehicles.
 ```lua
-dbify.vehicle.fetchAll({
-    --These are key datas to be used for the condition query (Optional)
-    {key_columnName1, key_columnValue1},
-    {key_columnName2, key_columnValue2},
-    ...
-}, callback(result, arguments)
-    print(toJSON(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.vehicle.fetchAll(
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+  },
+  function: callback(table: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
+  thread: self,
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+  },
+  ~: ...arguments
+))
 ```
 
 ---
