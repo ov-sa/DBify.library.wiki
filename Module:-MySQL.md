@@ -12,7 +12,7 @@ local bool: state = dbify.mysql.table.isValid(
 
 --Syntax #2:
 --Note: This syntax should only be used in conjunction w/ thread
-local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
+local table: result, table: arguments = self:await(dbify.mysql.table.isValid(
   thread: self,
   string: tableName,
   ~: ...arguments
@@ -25,7 +25,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
 --Syntax #1:
-local table: state = dbify.mysql.table.fetchContents(
+local bool: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
     --These are conditional datas used for the query (Optional)
