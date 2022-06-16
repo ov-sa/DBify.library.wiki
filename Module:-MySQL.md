@@ -182,6 +182,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
 ### ━ dbify.mysql.data.get() (Server)
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
+--Syntax #1:
 local bool: state = dbify.mysql.data.get(
   string: tableName,
   table: {
@@ -194,7 +195,7 @@ local bool: state = dbify.mysql.data.get(
     {string: columnName, ~: columnValue},
     ...
   },
-  bool: isSoloFetch,
+  bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   function: callback(table: result, table: arguments),
   ~: ...arguments
 )
