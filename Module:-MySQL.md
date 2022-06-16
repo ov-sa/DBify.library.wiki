@@ -4,7 +4,7 @@
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
 --Syntax #1:
-local bool: result = dbify.mysql.table.isValid(
+local bool: state = dbify.mysql.table.isValid(
   string: tableName,
   function: callback(result, arguments),
   ~: ...arguments
@@ -12,10 +12,9 @@ local bool: result = dbify.mysql.table.isValid(
 
 --Syntax #2:
 --Note: This syntax should only be used in conjunction w/ thread
-local bool: result = self:await(dbify.mysql.table.isValid(
+local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
   thread: self,
   string: tableName,
-  function: callback(result, arguments),
   ~: ...arguments
 ))
 ```
