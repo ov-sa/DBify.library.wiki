@@ -158,6 +158,23 @@ local bool: state = dbify.mysql.data.set(
   function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.mysql.data.set(
+  thread: self,
+  string: tableName,
+  table: {
+    --These are columns that has to be updated w/ their respective values
+    {string: columnName, ~: columnValue},
+    ...
+  },
+  table: {
+    --These are conditional datas that has to be used for the query
+    {string: columnName, ~: columnValue},
+    ...
+  },
+  ~: ...arguments
+))
 ```
 
 ---
