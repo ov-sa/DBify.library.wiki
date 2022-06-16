@@ -56,10 +56,19 @@ local bool: result, table: arguments = self:await(dbify.serial.create(
 ### ━ dbify.serial.delete() (Server)
 ##### @Objective: Deletes an existing serial.
 ```lua
-dbify.serial.delete(serial, callback(result, arguments)
-    print(tostring(result))
-    print(toJSON(arguments))
-end, ...)
+--Syntax #1:
+local bool: state = dbify.serial.delete(
+  string: serial,
+  function: callback(bool: result, table: arguments),
+  ~: ...arguments
+)
+
+--Syntax #2:
+local bool: result, table: arguments = self:await(dbify.serial.delete(
+  thread: self,
+  string: serial,
+  ~: ...arguments
+))
 ```
 
 ---
