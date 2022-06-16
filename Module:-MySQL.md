@@ -28,12 +28,12 @@ local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
 local bool: state = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
-    --These are key datas to be used for the condition query (Optional)
+    --These are conditional datas used for query (Optional)
     {string: columnName1, ~: columnValue1},
     {string: columnName2, ~: columnValue2},
     ...
   },
-  function: callback(result, arguments),
+  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
 
