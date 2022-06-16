@@ -343,4 +343,22 @@ local bool: state = dbify.inventory.item.getData(
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.inventory.item.getData(
+  thread: self,
+  int: inventoryID,
+  table: {
+    --These are items whose datas are to be retrieved
+    string: itemName,
+    ...
+  },
+  table: {
+    --These are item datas whose values are to be retrieved
+    string: dataName,
+    ...
+  },
+  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
+  ~: ...arguments
+))
 ```
