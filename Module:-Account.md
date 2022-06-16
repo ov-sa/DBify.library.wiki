@@ -117,4 +117,16 @@ local bool: state = dbify.account.getData(
   function: callback(table: result, table: arguments),
   ~: ...arguments
 )
+
+--Syntax #2:
+local table: result, table: arguments = self:await(dbify.account.getData(
+  thread: self,
+  string: accountName,
+  table: {
+    --These are columns whose values are to be retrieved
+    string: columnName,
+    ...
+  },
+  ~: ...arguments
+))
 ```
