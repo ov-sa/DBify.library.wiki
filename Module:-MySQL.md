@@ -14,14 +14,14 @@ This module aims at providing `Sequelize` (ORM) inspired efficient & reliable My
 local bool: state = dbify.mysql.table.isValid(
   string: tableName,
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
   thread: self,
   string: tableName,
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -39,7 +39,7 @@ local bool: state = dbify.mysql.table.fetchContents(
     ...
   },
   function: callback(table: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -51,7 +51,7 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
     {string: columnName, ~: columnValue},
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -65,7 +65,7 @@ local bool: state = dbify.mysql.column.isValid(
   string: tableName,
   string: columnName,
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -73,7 +73,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
   thread: self,
   string: tableName,
   string: columnName,
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -91,7 +91,7 @@ local bool: state = dbify.mysql.column.areValid(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -103,7 +103,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
     string: columnName,
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -121,7 +121,7 @@ local bool: state = dbify.mysql.column.delete(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -133,7 +133,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
     string: columnName,
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -156,7 +156,7 @@ local bool: state = dbify.mysql.data.set(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -173,7 +173,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -197,7 +197,7 @@ local bool: state = dbify.mysql.data.get(
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   function: callback(table: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -215,6 +215,6 @@ local table: result, table: arguments = self:await(dbify.mysql.data.get(
     ...
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
-  table: ...arguments
+  table: arguments
 ))
 ```
