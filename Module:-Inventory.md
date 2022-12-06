@@ -17,7 +17,7 @@ local bool: state = dbify.inventory.fetchAll(
     {string: columnName, ~: columnValue},
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -27,7 +27,7 @@ local table: result, table: arguments = self:await(dbify.inventory.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -44,7 +44,7 @@ local bool: state = dbify.inventory.ensureItems(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -55,7 +55,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.ensureItems(
     [string: itemName] = true,
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -67,13 +67,13 @@ local bool: result, table: arguments = self:await(dbify.inventory.ensureItems(
 --Syntax #1:
 local bool: state = dbify.inventory.create(
   function: callback(int: inventoryID, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
   thread: self,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -86,14 +86,14 @@ local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
 local bool: state = dbify.inventory.delete(
   int: inventoryID,
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.inventory.delete(
   thread: self,
   int: inventoryID,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -111,7 +111,7 @@ local bool: state = dbify.inventory.setData(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -123,7 +123,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -141,7 +141,7 @@ local bool: state = dbify.inventory.getData(
     ...
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -153,7 +153,7 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
     string: columnName,
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -171,7 +171,7 @@ local bool: state = dbify.inventory.item.add(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -183,7 +183,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
     {string: itemName, int: itemCount},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -201,7 +201,7 @@ local bool: state = dbify.inventory.item.remove(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -213,7 +213,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
     {string: itemName, int: itemCount},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -237,7 +237,7 @@ local bool: state = dbify.inventory.item.setProperty(
   },
   function: callback(bool: result, table: arguments),
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -255,7 +255,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -279,7 +279,7 @@ local bool: state = dbify.inventory.item.getProperty(
   },
   function: callback(table: result, table: arguments),
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -297,7 +297,7 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getPrope
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -321,7 +321,7 @@ local bool: state = dbify.inventory.item.setData(
   },
   function: callback(bool: result, table: arguments),
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -339,7 +339,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -363,7 +363,7 @@ local bool: state = dbify.inventory.item.getData(
   },
   function: callback(table: result, table: arguments),
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -381,6 +381,6 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getData(
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  ~: ...arguments
+  table: arguments
 ))
 ```
