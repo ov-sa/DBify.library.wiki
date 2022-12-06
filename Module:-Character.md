@@ -17,7 +17,7 @@ local bool: state = dbify.character.fetchAll(
     {string: columnName, ~: columnValue},
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -27,7 +27,7 @@ local table: result, table: arguments = self:await(dbify.character.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -39,13 +39,13 @@ local table: result, table: arguments = self:await(dbify.character.fetchAll(
 --Syntax #1:
 local bool: state = dbify.character.create(
   function: callback(int: characterID, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local int: characterID, table: arguments = self:await(dbify.character.create(
   thread: self,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -58,14 +58,14 @@ local int: characterID, table: arguments = self:await(dbify.character.create(
 local bool: state = dbify.character.delete(
   int: characterID,
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.character.delete(
   thread: self,
   int: characterID,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -83,7 +83,7 @@ local bool: state = dbify.character.setData(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -95,7 +95,7 @@ local bool: result, table: arguments = self:await(dbify.character.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -113,7 +113,7 @@ local bool: state = dbify.character.getData(
     ...
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -125,6 +125,6 @@ local table: result, table: arguments = self:await(dbify.character.getData(
     string: columnName,
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
