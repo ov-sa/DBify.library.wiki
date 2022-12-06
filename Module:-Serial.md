@@ -17,7 +17,7 @@ local bool: state = dbify.serial.fetchAll(
     {string: columnName, ~: columnValue},
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -27,7 +27,7 @@ local table: result, table: arguments = self:await(dbify.serial.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -40,14 +40,14 @@ local table: result, table: arguments = self:await(dbify.serial.fetchAll(
 local bool: state = dbify.serial.create(
   string: serial,
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.serial.create(
   thread: self,
   string: serial,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -60,14 +60,14 @@ local bool: result, table: arguments = self:await(dbify.serial.create(
 local bool: state = dbify.serial.delete(
   string: serial,
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.serial.delete(
   thread: self,
   string: serial,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -85,7 +85,7 @@ local bool: state = dbify.serial.setData(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -97,7 +97,7 @@ local bool: result, table: arguments = self:await(dbify.serial.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -115,7 +115,7 @@ local bool: state = dbify.serial.getData(
     ...
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -127,6 +127,6 @@ local table: result, table: arguments = self:await(dbify.serial.getData(
     string: columnName,
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
