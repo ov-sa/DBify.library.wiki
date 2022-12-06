@@ -17,7 +17,7 @@ local bool: state = dbify.vehicle.fetchAll(
     {string: columnName, ~: columnValue},
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -27,7 +27,7 @@ local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -39,13 +39,13 @@ local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
 --Syntax #1:
 local bool: state = dbify.vehicle.create(
   function: callback(int: vehicleID, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
   thread: self,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -58,14 +58,14 @@ local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
 local bool: state = dbify.vehicle.delete(
   int: vehicleID,
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.vehicle.delete(
   thread: self,
   int: vehicleID,
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -83,7 +83,7 @@ local bool: state = dbify.vehicle.setData(
     ...
   },
   function: callback(bool: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -95,7 +95,7 @@ local bool: result, table: arguments = self:await(dbify.vehicle.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
 
@@ -113,7 +113,7 @@ local bool: state = dbify.vehicle.getData(
     ...
   },
   function: callback(table: result, table: arguments),
-  ~: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -125,6 +125,6 @@ local table: result, table: arguments = self:await(dbify.vehicle.getData(
     string: columnName,
     ...
   },
-  ~: ...arguments
+  table: arguments
 ))
 ```
