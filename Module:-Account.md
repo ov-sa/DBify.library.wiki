@@ -17,7 +17,7 @@ local bool: state = dbify.account.fetchAll(
     {string: columnName, ~: columnValue},
   },
   function: callback(table: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -27,7 +27,7 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -40,14 +40,14 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
 local bool: state = dbify.account.create(
   string: accountName,
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.account.create(
   thread: self,
   string: accountName,
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -60,14 +60,14 @@ local bool: result, table: arguments = self:await(dbify.account.create(
 local bool: state = dbify.account.delete(
   string: accountName,
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.account.delete(
   thread: self,
   string: accountName,
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -85,7 +85,7 @@ local bool: state = dbify.account.setData(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -97,7 +97,7 @@ local bool: result, table: arguments = self:await(dbify.account.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
 
@@ -115,7 +115,7 @@ local bool: state = dbify.account.getData(
     ...
   },
   function: callback(table: result, table: arguments),
-  table: ...arguments
+  table: arguments
 )
 
 --Syntax #2:
@@ -127,6 +127,6 @@ local table: result, table: arguments = self:await(dbify.account.getData(
     string: columnName,
     ...
   },
-  table: ...arguments
+  table: arguments
 ))
 ```
