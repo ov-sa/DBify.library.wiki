@@ -9,20 +9,17 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 > **Prefer using APIs w/n [`try`](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader#-assetifythreadtry-shared) scope to catch exceptions as indicated below:**
 ```lua
 async(function(self)
-  try({
+  local result = try({
     exec = function(self)
       local tableName = "mytable"
-      result = dbify.mysql.table.isValid(tableName)
-      result = dbify.mysql.table.fetchContents(tableName)
-      result = dbify.mysql.table.fetchContents(tableName, {{"password", "MyUsername"}})
-      result = dbify.mysql.column.isValid(tableName, "password")
-      result = dbify.mysql.column.areValid(tableName, {"password"})
-      result = dbify.mysql.column.delete(tableName, {"password"})
-      result = dbify.mysql.data.set(tableName, { {"test", "testValue3"} }, { {"username", "MyUsername"} })
-      result = dbify.mysql.data.get(tableName, { "test" }, { {"username", "MyUsername"} }, true)
+      local isTableExisting = dbify.mysql.table.isValid(tableName)
+      if not isTableExisting then return false end
+      return dbify.mysql.table.fetchContents(tableName)
     end,
     catch = function(error) print(error) end
   })
+  print("Query Results:")
+  iprint(result)
 end):resume()
 ```
 
