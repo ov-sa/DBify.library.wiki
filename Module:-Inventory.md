@@ -10,14 +10,14 @@ For servers such as `DayZ`, `Roleplay`, `RPG` efficient & reliable inventory man
 ### ━ dbify.inventory.fetchAll() (Server)
 ##### @Objective: Fetches all existing inventories.
 ```lua
-local table: result, table: arguments = self:await(dbify.inventory.fetchAll(
+local table: result, table: arguments = dbify.inventory.fetchAll(
   thread: self,
   table: {
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -25,15 +25,15 @@ local table: result, table: arguments = self:await(dbify.inventory.fetchAll(
 ### ━ dbify.inventory.ensureItems() (Server)
 ##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.ensureItems(
+local bool: result, table: arguments = dbify.inventory.ensureItems(
   thread: self,
   table: {
     --These are items that has to be ensured
     [string: itemName] = true,
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -41,10 +41,10 @@ local bool: result, table: arguments = self:await(dbify.inventory.ensureItems(
 ### ━ dbify.inventory.create() (Server)
 ##### @Objective: Creates a new inventory.
 ```lua
-local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
+local int: inventoryID, table: arguments = dbify.inventory.create(
   thread: self,
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -52,11 +52,11 @@ local int: inventoryID, table: arguments = self:await(dbify.inventory.create(
 ### ━ dbify.inventory.delete() (Server)
 ##### @Objective: Deletes an existing inventory.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.delete(
+local bool: result, table: arguments = dbify.inventory.delete(
   thread: self,
   int: inventoryID,
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -64,7 +64,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.delete(
 ### ━ dbify.inventory.setData() (Server)
 ##### @Objective: Sets inventory datas of a valid inventory.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.setData(
+local bool: result, table: arguments = dbify.inventory.setData(
   thread: self,
   int: inventoryID,
   table: {
@@ -72,8 +72,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -81,7 +81,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.setData(
 ### ━ dbify.inventory.getData() (Server)
 ##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
-local table: result, table: arguments = self:await(dbify.inventory.getData(
+local table: result, table: arguments = dbify.inventory.getData(
   thread: self,
   int: inventoryID,
   table: {
@@ -89,8 +89,8 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
     string: columnName,
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -98,7 +98,7 @@ local table: result, table: arguments = self:await(dbify.inventory.getData(
 ### ━ dbify.inventory.item.add() (Server)
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.item.add(
+local bool: result, table: arguments = dbify.inventory.item.add(
   thread: self,
   int: inventoryID,
   table: {
@@ -106,8 +106,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
     {string: itemName, int: itemCount},
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -115,7 +115,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.add(
 ### ━ dbify.inventory.item.remove() (Server)
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
+local bool: result, table: arguments = dbify.inventory.item.remove(
   thread: self,
   int: inventoryID,
   table: {
@@ -123,8 +123,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
     {string: itemName, int: itemCount},
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -132,7 +132,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.remove(
 ### ━ dbify.inventory.item.setProperty() (Server)
 ##### @Objective: Sets item properties of ensured items.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.item.setProperty(
+local bool: result, table: arguments = dbify.inventory.item.setProperty(
   thread: self,
   int: inventoryID,
   table: {
@@ -146,8 +146,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -155,7 +155,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setProper
 ### ━ dbify.inventory.item.getProperty() (Server)
 ##### @Objective: Retrieves item properties of ensured items.
 ```lua
-local table: result, table: arguments = self:await(dbify.inventory.item.getProperty(
+local table: result, table: arguments = dbify.inventory.item.getProperty(
   thread: self,
   int: inventoryID,
   table: {
@@ -169,8 +169,8 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getPrope
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -178,7 +178,7 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getPrope
 ### ━ dbify.inventory.item.setData() (Server)
 ##### @Objective: Sets item datas of ensured items.
 ```lua
-local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
+local bool: result, table: arguments = dbify.inventory.item.setData(
   thread: self,
   int: inventoryID,
   table: {
@@ -192,8 +192,8 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -201,7 +201,7 @@ local bool: result, table: arguments = self:await(dbify.inventory.item.setData(
 ### ━ dbify.inventory.item.getData() (Server)
 ##### @Objective: Retrieves item datas of ensured items.
 ```lua
-local table: result, table: arguments = self:await(dbify.inventory.item.getData(
+local table: result, table: arguments = dbify.inventory.item.getData(
   thread: self,
   int: inventoryID,
   table: {
@@ -215,6 +215,6 @@ local table: result, table: arguments = self:await(dbify.inventory.item.getData(
     ...
   },
   bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
