@@ -18,7 +18,7 @@ local bool: result, table: arguments = dbify.mysql.table.isValid(
 ---
 
 ### ━ dbify.mysql.table.fetchContents() (Server)
-##### @Objective: Fetches complete contents of a valid MySQL table.
+##### @Objective: Fetches desired contents of a valid MySQL table.
 ```lua
 local table: result, table: arguments = dbify.mysql.table.fetchContents(
   string: tableName,
@@ -39,6 +39,9 @@ local table: result, table: arguments = dbify.mysql.table.fetchContents(
 local bool: result, table: arguments = dbify.mysql.column.isValid(
   string: tableName,
   string: columnName,
+  string: columnName,
+  ~: ...arguments
+)
   ~: ...arguments
 )
 ```
@@ -62,7 +65,7 @@ local bool: result, table: arguments = dbify.mysql.column.areValid(
 ---
 
 ### ━ dbify.mysql.column.delete()
-##### @Objective: Deletes columns of a valid MySQL table.
+##### @Objective: Deletes specified columns of a valid MySQL table.
 ```lua
 local bool: result, table: arguments = dbify.mysql.column.delete(
   string: tableName,
@@ -78,7 +81,7 @@ local bool: result, table: arguments = dbify.mysql.column.delete(
 ---
 
 ### ━ dbify.mysql.data.set() (Server)
-##### @Objective: Sets column datas of a valid MySQL table & columns.
+##### @Objective: Sets column datas of a valid MySQL table.
 ```lua
 local bool: result, table: arguments = dbify.mysql.data.set(
   string: tableName,
