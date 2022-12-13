@@ -2,7 +2,7 @@
 
 This module synchronizes built in MTA serials w/ MySQL & provides a management interface to integrate w/ your resources.
 
-Module can either be used for custom serials (Automated sync has to be disabled) or work in correlation with default serials otherwise (Automated sync has to be enabled). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-toggle-accountserial-sync).
+Module can either be used for custom serials (Native sync has to be disabled) or work in correlation with default serials otherwise (Native sync has to be enabled). [Refer](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-how-to-toggle-native-accountserial-sync) for sync state's modification.
 
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
