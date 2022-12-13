@@ -5,7 +5,7 @@ This module provides a custom character management interface to integrate w/ you
 ## ━ APIs
 
 > ### ⚠️ Disclaimer:
-> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+> #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
 ### ━ dbify.character.fetchAll() (Server)
 ##### @Objective: Fetches all existing characters.
