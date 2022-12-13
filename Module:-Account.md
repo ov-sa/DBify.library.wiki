@@ -49,7 +49,7 @@ local bool: result, table: arguments = dbify.account.delete(
 local bool: result, table: arguments = dbify.account.setData(
   string: accountName,
   table: {
-    --These are columns that has to be updated w/ their respective values
+    --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
@@ -65,7 +65,7 @@ local bool: result, table: arguments = dbify.account.setData(
 local table: result, table: arguments = dbify.account.getData(
   string: accountName,
   table: {
-    --These are columns whose values are to be retrieved
+    --Columns whose values are to be retrieved
     string: columnName,
     ...
   },
