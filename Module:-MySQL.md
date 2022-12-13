@@ -9,9 +9,8 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
-bool: result, table: arguments = dbify.mysql.table.isValid(
+local bool: result, table: arguments = dbify.mysql.table.isValid(
   string: tableName,
-  function: callback(bool: result, table: arguments),
   ~: ...arguments
 )
 ```
