@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-This module simulates and mimics `Sequelize` (ORM) like simple, efficient & reliable MySQL management. All APIs are in asynchronous and ORM format; Thus, are supposed to be used in conjunction w/ Assetify's [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader) module.
+DBify's MySQL pipeline simulates and mimics `Sequelize` (ORM) like simple, efficient & reliable MySQL management. All APIs are in asynchronous and ORM format; Thus, are supposed to be used in conjunction w/ Assetify's [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader) module.
 
 Wait no more, switch to DBify and eliminate the extra hassle & worries regarding [sql-injection](https://www.w3schools.com/sql/sql_injection.asp) & server freezing/network-trouble; Let DBify increase your productivity & manage it for you right out of the box😉.
 
