@@ -20,7 +20,7 @@ local bool: result, table: arguments = dbify.mysql.table.isValid(
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
-local table: result, table: arguments = self:await(dbify.mysql.table.fetchContents(
+local table: result, table: arguments = dbify.mysql.table.fetchContents(
   thread: self,
   string: tableName,
   table: {
@@ -29,7 +29,7 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
     ...
   },
   ~: ...arguments
-))
+)
 ```
 
 ---
@@ -37,12 +37,12 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
 ### ━ dbify.mysql.column.isValid() (Server)
 ##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
-local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
+local bool: result, table: arguments = dbify.mysql.column.isValid(
   thread: self,
   string: tableName,
   string: columnName,
   ~: ...arguments
-))
+)
 ```
 
 ---
@@ -50,7 +50,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
 ### ━ dbify.mysql.column.areValid() (Server)
 ##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
-local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
+local bool: result, table: arguments = dbify.mysql.column.areValid(
   thread: self,
   string: tableName,
   table: {
@@ -59,7 +59,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
     ...
   },
   ~: ...arguments
-))
+)
 ```
 
 ---
@@ -67,7 +67,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
 ### ━ dbify.mysql.column.delete()
 ##### @Objective: Deletes columns of a valid MySQL table.
 ```lua
-local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
+local bool: result, table: arguments = dbify.mysql.column.delete(
   thread: self,
   string: tableName,
   table: {
@@ -76,7 +76,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
     ...
   },
   ~: ...arguments
-))
+)
 ```
 
 ---
@@ -84,7 +84,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
 ### ━ dbify.mysql.data.set() (Server)
 ##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
-local bool: result, table: arguments = self:await(dbify.mysql.data.set(
+local bool: result, table: arguments = dbify.mysql.data.set(
   thread: self,
   string: tableName,
   table: {
@@ -98,7 +98,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
     ...
   },
   ~: ...arguments
-))
+)
 ```
 
 ---
@@ -106,7 +106,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
 ### ━ dbify.mysql.data.get() (Server)
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
-local table: result, table: arguments = self:await(dbify.mysql.data.get(
+local table: result, table: arguments = dbify.mysql.data.get(
   thread: self,
   string: tableName,
   table: {
@@ -121,5 +121,5 @@ local table: result, table: arguments = self:await(dbify.mysql.data.get(
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   ~: ...arguments
-))
+)
 ```
