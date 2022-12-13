@@ -7,10 +7,10 @@ Module can either be used for custom serials (Automated sync has to be disabled)
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
-### ━ dbify.serial.fetchAll() (Server)
+### ━ dbify.module.serial.fetchAll() (Server)
 ##### @Objective: Fetches all existing serials.
 ```lua
-local table: result, table: arguments = dbify.serial.fetchAll(
+local table: result, table: arguments = dbify.module.serial.fetchAll(
   table: {
     --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
@@ -21,10 +21,10 @@ local table: result, table: arguments = dbify.serial.fetchAll(
 
 ---
 
-### ━ dbify.serial.create() (Server)
+### ━ dbify.module.serial.create() (Server)
 ##### @Objective: Creates a new serial.
 ```lua
-local bool: result, table: arguments = dbify.serial.create(
+local bool: result, table: arguments = dbify.module.serial.create(
   string: serial,
   ~: ...arguments
 )
@@ -32,10 +32,10 @@ local bool: result, table: arguments = dbify.serial.create(
 
 ---
 
-### ━ dbify.serial.delete() (Server)
+### ━ dbify.module.serial.delete() (Server)
 ##### @Objective: Deletes an existing serial.
 ```lua
-local bool: result, table: arguments = dbify.serial.delete(
+local bool: result, table: arguments = dbify.module.serial.delete(
   string: serial,
   ~: ...arguments
 )
@@ -43,10 +43,10 @@ local bool: result, table: arguments = dbify.serial.delete(
 
 ---
 
-### ━ dbify.serial.setData() (Server)
+### ━ dbify.module.serial.setData() (Server)
 ##### @Objective: Sets serial datas of a valid serial.
 ```lua
-local bool: result, table: arguments = dbify.serial.setData(
+local bool: result, table: arguments = dbify.module.serial.setData(
   string: serial,
   table: {
     --Columns to be updated w/ their respective values
@@ -59,10 +59,10 @@ local bool: result, table: arguments = dbify.serial.setData(
 
 ---
 
-### ━ dbify.serial.getData() (Server)
+### ━ dbify.module.serial.getData() (Server)
 ##### @Objective: Retrieves serial datas of a valid serial.
 ```lua
-local table: result, table: arguments = dbify.serial.getData(
+local table: result, table: arguments = dbify.module.serial.getData(
   string: serial,
   table: {
     --Columns whose values are to be retrieved
