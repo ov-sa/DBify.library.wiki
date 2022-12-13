@@ -16,7 +16,10 @@ async(function(self)
       if not isTableExisting then return false end
       return dbify.mysql.table.fetchContents(tableName)
     end,
-    catch = function(error) print(error) end
+    catch = function(error)
+      print(error)
+      return false
+    end
   })
   print("Query Results:")
   iprint(result)
