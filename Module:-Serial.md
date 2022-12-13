@@ -12,7 +12,7 @@ Module can either be used for custom serials (Automated sync has to be disabled)
 ```lua
 local table: result, table: arguments = dbify.serial.fetchAll(
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
   ~: ...arguments
