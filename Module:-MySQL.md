@@ -21,7 +21,6 @@ local bool: result, table: arguments = dbify.mysql.table.isValid(
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
 local table: result, table: arguments = dbify.mysql.table.fetchContents(
-  thread: self,
   string: tableName,
   table: {
     --These are conditional datas that has to be used for the query
@@ -38,7 +37,6 @@ local table: result, table: arguments = dbify.mysql.table.fetchContents(
 ##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
 local bool: result, table: arguments = dbify.mysql.column.isValid(
-  thread: self,
   string: tableName,
   string: columnName,
   ~: ...arguments
@@ -51,7 +49,6 @@ local bool: result, table: arguments = dbify.mysql.column.isValid(
 ##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
 local bool: result, table: arguments = dbify.mysql.column.areValid(
-  thread: self,
   string: tableName,
   table: {
     --These are column names that has to be validated
@@ -68,7 +65,6 @@ local bool: result, table: arguments = dbify.mysql.column.areValid(
 ##### @Objective: Deletes columns of a valid MySQL table.
 ```lua
 local bool: result, table: arguments = dbify.mysql.column.delete(
-  thread: self,
   string: tableName,
   table: {
     --These are column names that has to be deleted
@@ -85,7 +81,6 @@ local bool: result, table: arguments = dbify.mysql.column.delete(
 ##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
 local bool: result, table: arguments = dbify.mysql.data.set(
-  thread: self,
   string: tableName,
   table: {
     --These are columns that has to be updated w/ their respective values
@@ -107,7 +102,6 @@ local bool: result, table: arguments = dbify.mysql.data.set(
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
 local table: result, table: arguments = dbify.mysql.data.get(
-  thread: self,
   string: tableName,
   table: {
     --These are columns whose values are to be retrieved
