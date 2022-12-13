@@ -10,14 +10,13 @@ For servers such as `DayZ`, `Roleplay`, `RPG`, `Arenas` where saving vehicles ma
 ### ━ dbify.vehicle.fetchAll() (Server)
 ##### @Objective: Fetches all existing vehicles.
 ```lua
-local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
-  thread: self,
+local table: result, table: arguments = dbify.vehicle.fetchAll(
   table: {
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -25,10 +24,9 @@ local table: result, table: arguments = self:await(dbify.vehicle.fetchAll(
 ### ━ dbify.vehicle.create() (Server)
 ##### @Objective: Creates a new vehicle.
 ```lua
-local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
-  thread: self,
-  table: arguments
-))
+local int: vehicleID, table: arguments = dbify.vehicle.create(
+  ~: ...arguments
+)
 ```
 
 ---
@@ -36,11 +34,10 @@ local int: vehicleID, table: arguments = self:await(dbify.vehicle.create(
 ### ━ dbify.vehicle.delete() (Server)
 ##### @Objective: Deletes an existing vehicle.
 ```lua
-local bool: result, table: arguments = self:await(dbify.vehicle.delete(
-  thread: self,
+local bool: result, table: arguments = dbify.vehicle.delete(
   int: vehicleID,
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -48,16 +45,15 @@ local bool: result, table: arguments = self:await(dbify.vehicle.delete(
 ### ━ dbify.vehicle.setData() (Server)
 ##### @Objective: Sets vehicle datas of a valid vehicle.
 ```lua
-local bool: result, table: arguments = self:await(dbify.vehicle.setData(
-  thread: self,
+local bool: result, table: arguments = dbify.vehicle.setData(
   int: vehicleID,
   table: {
     --These are columns that has to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
 
 ---
@@ -65,14 +61,13 @@ local bool: result, table: arguments = self:await(dbify.vehicle.setData(
 ### ━ dbify.vehicle.getData() (Server)
 ##### @Objective: Retrieves vehicle datas of a valid vehicle.
 ```lua
-local table: result, table: arguments = self:await(dbify.vehicle.getData(
-  thread: self,
+local table: result, table: arguments = dbify.vehicle.getData(
   int: vehicleID,
   table: {
     --These are columns whose values are to be retrieved
     string: columnName,
     ...
   },
-  table: arguments
-))
+  ~: ...arguments
+)
 ```
