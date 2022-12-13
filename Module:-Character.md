@@ -10,7 +10,7 @@ This module provides a custom character management interface to integrate w/ you
 ```lua
 local table: result, table: arguments = dbify.character.fetchAll(
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
   table: arguments
@@ -46,7 +46,7 @@ local bool: result, table: arguments = dbify.character.delete(
 local bool: result, table: arguments = dbify.character.setData(
   int: characterID,
   table: {
-    --These are columns that has to be updated w/ their respective values
+    --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
@@ -62,7 +62,7 @@ local bool: result, table: arguments = dbify.character.setData(
 local table: result, table: arguments = dbify.character.getData(
   int: characterID,
   table: {
-    --These are columns whose values are to be retrieved
+    --Columns whose values are to be retrieved
     string: columnName,
     ...
   },
