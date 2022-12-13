@@ -1,11 +1,11 @@
 ## ━ What's the Objective?
 
-This module synchronizes built in MTA serials w/ MySQL & provides a management interface to integrate w/ your resources. Module can either be used for custom serials (Automated sync has to be disabled for this case) or work in correlation with default serials otherwise (Automated sync has to be enabled for this case). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-turn-off-auto-accountserial-synchronization).
+This module synchronizes built in MTA serials w/ MySQL & provides a management interface to integrate w/ your resources.
+
+Module can either be used for custom serials (Automated sync has to be disabled) or work in correlation with default serials otherwise (Automated sync has to be enabled). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-toggle-accountserial-sync).
 
 ## ━ APIs
-
-> ### ⚠️ Disclaimer:
-> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
+> #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
 ### ━ dbify.serial.fetchAll() (Server)
 ##### @Objective: Fetches all existing serials.
