@@ -16,7 +16,7 @@
         options = ""
     }
     ```
-5. Add `"DBify_Library"` into `assetify_library/files/assets/module/manifest.json`.
+5. Add `-: "DBify_Library"` into `assetify_library/files/assets/module/manifest.vcl`.
 6. Type `restart assetify_library` to load the module.
 7. Presuming you have installed the library, this page guides you on how to get started with the framework!
 8. Initialize **DBify's** module within the resource you want to use it.
