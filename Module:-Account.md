@@ -2,7 +2,7 @@
 
 This module synchronizes built in MTA accounts w/ MySQL & provides a management interface to integrate w/ your resources.
 
-Module can either be used for custom accounts (Automated sync has to be disabled for this case) or work in correlation with default accounts otherwise (Automated sync has to be enabled for this case). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-toggle-accountserial-sync).
+Module can either be used for custom accounts (Automated sync has to be disabled) or work in correlation with default accounts otherwise (Automated sync has to be enabled). For modifying automated sync's state [refer](https://github.com/ov-sa/DBify-Library/wiki#-how-to-toggle-accountserial-sync).
 
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
@@ -10,17 +10,6 @@ Module can either be used for custom accounts (Automated sync has to be disabled
 ### ━ dbify.account.fetchAll() (Server)
 ##### @Objective: Fetches all existing accounts.
 ```lua
---Syntax #1:
-local bool: state = dbify.account.fetchAll(
-  table: {
-    --These are conditional datas that has to be used for the query
-    {string: columnName, ~: columnValue},
-  },
-  function: callback(table: result, table: arguments),
-  table: arguments
-)
-
---Syntax #2:
 local table: result, table: arguments = self:await(dbify.account.fetchAll(
   thread: self,
   table: {
@@ -36,14 +25,6 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
 ### ━ dbify.account.create() (Server)
 ##### @Objective: Creates a new account.
 ```lua
---Syntax #1:
-local bool: state = dbify.account.create(
-  string: accountName,
-  function: callback(bool: result, table: arguments),
-  table: arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.account.create(
   thread: self,
   string: accountName,
@@ -56,14 +37,6 @@ local bool: result, table: arguments = self:await(dbify.account.create(
 ### ━ dbify.account.delete() (Server)
 ##### @Objective: Deletes an existing account.
 ```lua
---Syntax #1:
-local bool: state = dbify.account.delete(
-  string: accountName,
-  function: callback(bool: result, table: arguments),
-  table: arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.account.delete(
   thread: self,
   string: accountName,
@@ -76,19 +49,6 @@ local bool: result, table: arguments = self:await(dbify.account.delete(
 ### ━ dbify.account.setData() (Server)
 ##### @Objective: Sets account datas of a valid account.
 ```lua
---Syntax #1:
-local bool: state = dbify.account.setData(
-  string: accountName,
-  table: {
-    --These are columns that has to be updated w/ their respective values
-    {string: columnName, ~: columnValue},
-    ...
-  },
-  function: callback(bool: result, table: arguments),
-  table: arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.account.setData(
   thread: self,
   string: accountName,
@@ -106,19 +66,6 @@ local bool: result, table: arguments = self:await(dbify.account.setData(
 ### ━ dbify.account.getData() (Server)
 ##### @Objective: Retrieves account datas of a valid account.
 ```lua
---Syntax #1:
-local bool: state = dbify.account.getData(
-  string: accountName,
-  table: {
-    --These are columns whose values are to be retrieved
-    string: columnName,
-    ...
-  },
-  function: callback(table: result, table: arguments),
-  table: arguments
-)
-
---Syntax #2:
 local table: result, table: arguments = self:await(dbify.account.getData(
   thread: self,
   string: accountName,
