@@ -8,7 +8,9 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 > ### ⚠️ Recommendation:
 > **Prefer using APIs w/n [`try`](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader#-assetifythreadtry-shared) scope to catch exceptions as indicated below:**
 ```lua
+--Creates an async environment via Assetify's thread module for API usage
 async(function(self)
+  --Safely execute all our APIs without aborting our main thread
   local result = try({
     exec = function(self)
       --Use all DBify APIs in here inorder to catch exceptions
