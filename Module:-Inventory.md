@@ -171,12 +171,12 @@ local table: result, table: arguments = dbify.inventory.item.getProperty(
 local bool: result, table: arguments = dbify.inventory.item.setData(
   int: inventoryID,
   table: {
-    --These are items whose datas are to be updated
+    --Items whose datas are to be updated
     string: itemName,
     ...
   },
   table: {
-    --These are item datas that has to be updated for specified items w/ their respective values
+    --Item datas that has to be updated for specified items w/ their respective values
     {string: dataName, ~: dataValue},
     ...
   },
@@ -193,12 +193,12 @@ local bool: result, table: arguments = dbify.inventory.item.setData(
 local table: result, table: arguments = dbify.inventory.item.getData(
   int: inventoryID,
   table: {
-    --These are items whose datas are to be retrieved
+    --Items whose datas are to be retrieved
     string: itemName,
     ...
   },
   table: {
-    --These are item datas whose values are to be retrieved
+    --Item datas whose values are to be retrieved
     string: dataName,
     ...
   },
