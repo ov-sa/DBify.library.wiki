@@ -15,7 +15,7 @@ local table: result, table: arguments = dbify.character.fetchAll(
     --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -25,7 +25,7 @@ local table: result, table: arguments = dbify.character.fetchAll(
 ##### @Objective: Creates a new character.
 ```lua
 local int: characterID, table: arguments = dbify.character.create(
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -36,7 +36,7 @@ local int: characterID, table: arguments = dbify.character.create(
 ```lua
 local bool: result, table: arguments = dbify.character.delete(
   int: characterID,
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -52,7 +52,7 @@ local bool: result, table: arguments = dbify.character.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -68,6 +68,6 @@ local table: result, table: arguments = dbify.character.getData(
     string: columnName,
     ...
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
