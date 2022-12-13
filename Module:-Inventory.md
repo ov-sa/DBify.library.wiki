@@ -136,7 +136,6 @@ local bool: result, table: arguments = dbify.inventory.item.setProperty(
     {string: propertyName, ~: propertyValue},
     ...
   },
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
 ```
@@ -158,7 +157,6 @@ local table: result, table: arguments = dbify.inventory.item.getProperty(
     string: propertyName,
     ...
   },
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
 ```
@@ -180,7 +178,6 @@ local bool: result, table: arguments = dbify.inventory.item.setData(
     {string: dataName, ~: dataValue},
     ...
   },
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
 ```
@@ -202,7 +199,6 @@ local table: result, table: arguments = dbify.inventory.item.getData(
     string: dataName,
     ...
   },
-  bool: cloneTable, --Enabling this forces query to clone the passed table to avoid manipulation of original table
   ~: ...arguments
 )
 ```
