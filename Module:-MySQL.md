@@ -9,7 +9,6 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
---Syntax #1:
 bool: result, table: arguments = dbify.mysql.table.isValid(
   string: tableName,
   function: callback(bool: result, table: arguments),
@@ -22,19 +21,6 @@ bool: result, table: arguments = dbify.mysql.table.isValid(
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches complete contents of a valid MySQL table.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.table.fetchContents(
-  string: tableName,
-  table: {
-    --These are conditional datas that has to be used for the query
-    {string: columnName, ~: columnValue},
-    ...
-  },
-  function: callback(table: result, table: arguments),
-  ~: ...arguments
-)
-
---Syntax #2:
 local table: result, table: arguments = self:await(dbify.mysql.table.fetchContents(
   thread: self,
   string: tableName,
@@ -43,7 +29,7 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
+  ~: ...arguments
 ))
 ```
 
@@ -52,20 +38,12 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
 ### ━ dbify.mysql.column.isValid() (Server)
 ##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.column.isValid(
-  string: tableName,
-  string: columnName,
-  function: callback(bool: result, table: arguments),
-  ~: ...arguments
-)
-
 --Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
   thread: self,
   string: tableName,
   string: columnName,
-  table: arguments
+  ~: ...arguments
 ))
 ```
 
@@ -74,19 +52,6 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
 ### ━ dbify.mysql.column.areValid() (Server)
 ##### @Objective: Validates the existence of multiple columns of a valid MySQL table.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.column.areValid(
-  string: tableName,
-  table: {
-    --These are column names that has to be validated
-    string: columnName,
-    ...
-  },
-  function: callback(bool: result, table: arguments),
-  ~: ...arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
   thread: self,
   string: tableName,
@@ -95,7 +60,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
     string: columnName,
     ...
   },
-  table: arguments
+  ~: ...arguments
 ))
 ```
 
@@ -104,19 +69,6 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.areValid(
 ### ━ dbify.mysql.column.delete()
 ##### @Objective: Deletes columns of a valid MySQL table.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.column.delete(
-  string: tableName,
-  table: {
-    --These are column names that has to be deleted
-    string: columnName,
-    ...
-  },
-  function: callback(bool: result, table: arguments),
-  ~: ...arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
   thread: self,
   string: tableName,
@@ -125,7 +77,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
     string: columnName,
     ...
   },
-  table: arguments
+  ~: ...arguments
 ))
 ```
 
@@ -134,24 +86,6 @@ local bool: result, table: arguments = self:await(dbify.mysql.column.delete(
 ### ━ dbify.mysql.data.set() (Server)
 ##### @Objective: Sets column datas of a valid MySQL table & columns.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.data.set(
-  string: tableName,
-  table: {
-    --These are columns that has to be updated w/ their respective values
-    {string: columnName, ~: columnValue},
-    ...
-  },
-  table: {
-    --These are conditional datas that has to be used for the query
-    {string: columnName, ~: columnValue},
-    ...
-  },
-  function: callback(bool: result, table: arguments),
-  ~: ...arguments
-)
-
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.data.set(
   thread: self,
   string: tableName,
@@ -165,7 +99,7 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
+  ~: ...arguments
 ))
 ```
 
@@ -174,25 +108,6 @@ local bool: result, table: arguments = self:await(dbify.mysql.data.set(
 ### ━ dbify.mysql.data.get() (Server)
 ##### @Objective: Retrieves column datas of a valid MySQL table.
 ```lua
---Syntax #1:
-local bool: state = dbify.mysql.data.get(
-  string: tableName,
-  table: {
-    --These are columns whose values are to be retrieved
-    string: columnName,
-    ...
-  },
-  table: {
-    --These are conditional datas that has to be used for the query
-    {string: columnName, ~: columnValue},
-    ...
-  },
-  bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
-  function: callback(table: result, table: arguments),
-  ~: ...arguments
-)
-
---Syntax #2:
 local table: result, table: arguments = self:await(dbify.mysql.data.get(
   thread: self,
   string: tableName,
@@ -207,6 +122,6 @@ local table: result, table: arguments = self:await(dbify.mysql.data.get(
     ...
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
-  table: arguments
+  ~: ...arguments
 ))
 ```
