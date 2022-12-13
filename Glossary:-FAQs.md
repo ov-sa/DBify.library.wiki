@@ -7,8 +7,8 @@ Yes, its completely a standalone Assetify module built from ground up with heavy
 
 Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings as per your requirements.
 ```lua
-syncNativeAccounts = true
-syncNativeSerials = true
+syncNativeAccounts = true/false
+syncNativeSerials = true/false
 ```
 
 ---
