@@ -5,7 +5,7 @@ This module simulates and mimics `Sequelize` (ORM) like simple, efficient & reli
 Wait no more, switch to DBify and eliminate the extra hassle & worries regarding [sql-injection](https://www.w3schools.com/sql/sql_injection.asp) & server freezing/network-trouble; Let DBify increase your productivity & manage it for you right out of the box😉.
 
 ## ━ APIs
-> #### ⚠️ [API Usage Example](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
+> #### 📌 [API Usage Example](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
