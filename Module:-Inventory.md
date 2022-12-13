@@ -12,7 +12,7 @@ For servers such as `DayZ`, `Roleplay`, `RPG` efficient & reliable inventory man
 ```lua
 local table: result, table: arguments = dbify.inventory.fetchAll(
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
   ~: ...arguments
@@ -26,7 +26,7 @@ local table: result, table: arguments = dbify.inventory.fetchAll(
 ```lua
 local bool: result, table: arguments = dbify.inventory.ensureItems(
   table: {
-    --These are items that has to be ensured
+    --Items to be ensured
     [string: itemName] = true,
     ...
   },
@@ -63,7 +63,7 @@ local bool: result, table: arguments = dbify.inventory.delete(
 local bool: result, table: arguments = dbify.inventory.setData(
   int: inventoryID,
   table: {
-    --These are columns that has to be updated w/ their respective values
+    --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
@@ -79,7 +79,7 @@ local bool: result, table: arguments = dbify.inventory.setData(
 local table: result, table: arguments = dbify.inventory.getData(
   int: inventoryID,
   table: {
-    --These are columns whose values are to be retrieved
+    --Columns whose values are to be retrieved
     string: columnName,
     ...
   },
