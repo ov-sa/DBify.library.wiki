@@ -1,6 +1,8 @@
 ## ━ What's the Objective?
 
-This module provides a custom character management interface to integrate w/ your resources. For servers such as `DayZ`, `Roleplay`, `RPG`, `Arenas` where clients can create multiple character under their account, this module comes into the play!
+This module provides a custom character management interface to integrate w/ your resources.
+
+For servers such as `DayZ`, `Roleplay`, `RPG`, `Arenas` where clients are essentially expected to create multiple character under their account, this module comes into the play!
 
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
