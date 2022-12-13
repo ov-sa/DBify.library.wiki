@@ -12,7 +12,7 @@ For servers such as `DayZ`, `Roleplay`, `RPG`, `Arenas` where saving vehicles ma
 ```lua
 local table: result, table: arguments = dbify.vehicle.fetchAll(
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
   ~: ...arguments
@@ -48,7 +48,7 @@ local bool: result, table: arguments = dbify.vehicle.delete(
 local bool: result, table: arguments = dbify.vehicle.setData(
   int: vehicleID,
   table: {
-    --These are columns that has to be updated w/ their respective values
+    --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
@@ -64,7 +64,7 @@ local bool: result, table: arguments = dbify.vehicle.setData(
 local table: result, table: arguments = dbify.vehicle.getData(
   int: vehicleID,
   table: {
-    --These are columns whose values are to be retrieved
+    --Columns whose values are to be retrieved
     string: columnName,
     ...
   },
