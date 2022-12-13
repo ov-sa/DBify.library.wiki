@@ -7,10 +7,10 @@ For servers such as `DayZ`, `Roleplay`, `RPG` efficient & reliable inventory man
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
-### ━ dbify.inventory.fetchAll() (Server)
+### ━ dbify.module.inventory.fetchAll() (Server)
 ##### @Objective: Fetches all existing inventories.
 ```lua
-local table: result, table: arguments = dbify.inventory.fetchAll(
+local table: result, table: arguments = dbify.module.inventory.fetchAll(
   table: {
     --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
@@ -21,10 +21,10 @@ local table: result, table: arguments = dbify.inventory.fetchAll(
 
 ---
 
-### ━ dbify.inventory.ensureItems() (Server)
+### ━ dbify.module.inventory.ensureItems() (Server)
 ##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
-local bool: result, table: arguments = dbify.inventory.ensureItems(
+local bool: result, table: arguments = dbify.module.inventory.ensureItems(
   table: {
     --Items to be ensured
     [string: itemName] = true,
@@ -36,20 +36,20 @@ local bool: result, table: arguments = dbify.inventory.ensureItems(
 
 ---
 
-### ━ dbify.inventory.create() (Server)
+### ━ dbify.module.inventory.create() (Server)
 ##### @Objective: Creates a new inventory.
 ```lua
-local int: inventoryID, table: arguments = dbify.inventory.create(
+local int: inventoryID, table: arguments = dbify.module.inventory.create(
   ~: ...arguments
 )
 ```
 
 ---
 
-### ━ dbify.inventory.delete() (Server)
+### ━ dbify.module.inventory.delete() (Server)
 ##### @Objective: Deletes an existing inventory.
 ```lua
-local bool: result, table: arguments = dbify.inventory.delete(
+local bool: result, table: arguments = dbify.module.inventory.delete(
   int: inventoryID,
   ~: ...arguments
 )
@@ -57,10 +57,10 @@ local bool: result, table: arguments = dbify.inventory.delete(
 
 ---
 
-### ━ dbify.inventory.setData() (Server)
+### ━ dbify.module.inventory.setData() (Server)
 ##### @Objective: Sets inventory datas of a valid inventory.
 ```lua
-local bool: result, table: arguments = dbify.inventory.setData(
+local bool: result, table: arguments = dbify.module.inventory.setData(
   int: inventoryID,
   table: {
     --Columns to be updated w/ their respective values
@@ -73,10 +73,10 @@ local bool: result, table: arguments = dbify.inventory.setData(
 
 ---
 
-### ━ dbify.inventory.getData() (Server)
+### ━ dbify.module.inventory.getData() (Server)
 ##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
-local table: result, table: arguments = dbify.inventory.getData(
+local table: result, table: arguments = dbify.module.inventory.getData(
   int: inventoryID,
   table: {
     --Columns whose values are to be retrieved
@@ -89,10 +89,10 @@ local table: result, table: arguments = dbify.inventory.getData(
 
 ---
 
-### ━ dbify.inventory.item.add() (Server)
+### ━ dbify.module.inventory.item.add() (Server)
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
-local bool: result, table: arguments = dbify.inventory.item.add(
+local bool: result, table: arguments = dbify.module.inventory.item.add(
   int: inventoryID,
   table: {
     --Items to be added to the inventory w/ their respective counts
@@ -105,10 +105,10 @@ local bool: result, table: arguments = dbify.inventory.item.add(
 
 ---
 
-### ━ dbify.inventory.item.remove() (Server)
+### ━ dbify.module.inventory.item.remove() (Server)
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
-local bool: result, table: arguments = dbify.inventory.item.remove(
+local bool: result, table: arguments = dbify.module.inventory.item.remove(
   int: inventoryID,
   table: {
     --Items to be removed from the inventory w/ their respective counts
@@ -121,10 +121,10 @@ local bool: result, table: arguments = dbify.inventory.item.remove(
 
 ---
 
-### ━ dbify.inventory.item.setProperty() (Server)
+### ━ dbify.module.inventory.item.setProperty() (Server)
 ##### @Objective: Sets item properties of ensured items.
 ```lua
-local bool: result, table: arguments = dbify.inventory.item.setProperty(
+local bool: result, table: arguments = dbify.module.inventory.item.setProperty(
   int: inventoryID,
   table: {
     --Items whose properties are to be updated
@@ -142,10 +142,10 @@ local bool: result, table: arguments = dbify.inventory.item.setProperty(
 
 ---
 
-### ━ dbify.inventory.item.getProperty() (Server)
+### ━ dbify.module.inventory.item.getProperty() (Server)
 ##### @Objective: Retrieves item properties of ensured items.
 ```lua
-local table: result, table: arguments = dbify.inventory.item.getProperty(
+local table: result, table: arguments = dbify.module.inventory.item.getProperty(
   int: inventoryID,
   table: {
     --Items whose properties are to be retrieved
@@ -163,10 +163,10 @@ local table: result, table: arguments = dbify.inventory.item.getProperty(
 
 ---
 
-### ━ dbify.inventory.item.setData() (Server)
+### ━ dbify.module.inventory.item.setData() (Server)
 ##### @Objective: Sets item datas of ensured items.
 ```lua
-local bool: result, table: arguments = dbify.inventory.item.setData(
+local bool: result, table: arguments = dbify.module.inventory.item.setData(
   int: inventoryID,
   table: {
     --Items whose datas are to be updated
@@ -184,10 +184,10 @@ local bool: result, table: arguments = dbify.inventory.item.setData(
 
 ---
 
-### ━ dbify.inventory.item.getData() (Server)
+### ━ dbify.module.inventory.item.getData() (Server)
 ##### @Objective: Retrieves item datas of ensured items.
 ```lua
-local table: result, table: arguments = dbify.inventory.item.getData(
+local table: result, table: arguments = dbify.module.inventory.item.getData(
   int: inventoryID,
   table: {
     --Items whose datas are to be retrieved
