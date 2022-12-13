@@ -95,7 +95,7 @@ local table: result, table: arguments = dbify.inventory.getData(
 local bool: result, table: arguments = dbify.inventory.item.add(
   int: inventoryID,
   table: {
-    --These are items that has to be added to the inventory w/ their respective counts
+    --Items to be added to the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -111,7 +111,7 @@ local bool: result, table: arguments = dbify.inventory.item.add(
 local bool: result, table: arguments = dbify.inventory.item.remove(
   int: inventoryID,
   table: {
-    --These are items that has to be removed from the inventory w/ their respective counts
+    --Items to be removed from the inventory w/ their respective counts
     {string: itemName, int: itemCount},
     ...
   },
@@ -127,12 +127,12 @@ local bool: result, table: arguments = dbify.inventory.item.remove(
 local bool: result, table: arguments = dbify.inventory.item.setProperty(
   int: inventoryID,
   table: {
-    --These are items whose properties are to be updated
+    --Items whose properties are to be updated
     string: itemName,
     ...
   },
   table: {
-    --These are item properties that has to be updated for specified items w/ their respective values
+    --Item properties to be updated for specified items w/ their respective values
     {string: propertyName, ~: propertyValue},
     ...
   },
@@ -149,12 +149,12 @@ local bool: result, table: arguments = dbify.inventory.item.setProperty(
 local table: result, table: arguments = dbify.inventory.item.getProperty(
   int: inventoryID,
   table: {
-    --These are items whose properties are to be retrieved
+    --Items whose properties are to be retrieved
     string: itemName,
     ...
   },
   table: {
-    --These are item properties that has to be retrieved for specified items
+    --Item properties to be retrieved for specified items
     string: propertyName,
     ...
   },
