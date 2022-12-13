@@ -23,10 +23,9 @@ async(function(self)
     end
   })
 
-  if result
-    print("Query Results:")
-    iprint(result)
-  end
+  if not result then return false end
+  print("Query Results:")
+  iprint(result)
 end):resume()
 ```
 
