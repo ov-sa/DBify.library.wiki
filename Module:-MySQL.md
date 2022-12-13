@@ -10,18 +10,11 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
 --Syntax #1:
-local bool: state = dbify.mysql.table.isValid(
+bool: result, table: arguments = dbify.mysql.table.isValid(
   string: tableName,
   function: callback(bool: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
-
---Syntax #2:
-local bool: result, table: arguments = self:await(dbify.mysql.table.isValid(
-  thread: self,
-  string: tableName,
-  table: arguments
-))
 ```
 
 ---
@@ -38,7 +31,7 @@ local bool: state = dbify.mysql.table.fetchContents(
     ...
   },
   function: callback(table: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
@@ -64,7 +57,7 @@ local bool: state = dbify.mysql.column.isValid(
   string: tableName,
   string: columnName,
   function: callback(bool: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
@@ -90,7 +83,7 @@ local bool: state = dbify.mysql.column.areValid(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
@@ -120,7 +113,7 @@ local bool: state = dbify.mysql.column.delete(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
@@ -155,7 +148,7 @@ local bool: state = dbify.mysql.data.set(
     ...
   },
   function: callback(bool: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
@@ -196,7 +189,7 @@ local bool: state = dbify.mysql.data.get(
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   function: callback(table: result, table: arguments),
-  table: arguments
+  ~: ...arguments
 )
 
 --Syntax #2:
