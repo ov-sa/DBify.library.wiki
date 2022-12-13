@@ -24,7 +24,7 @@ local bool: result, table: arguments = dbify.mysql.table.isValid(
 local table: result, table: arguments = dbify.mysql.table.fetchContents(
   string: tableName,
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
     ...
   },
@@ -42,8 +42,6 @@ local bool: result, table: arguments = dbify.mysql.column.isValid(
   string: columnName,
   ~: ...arguments
 )
-  ~: ...arguments
-)
 ```
 
 ---
@@ -54,7 +52,7 @@ local bool: result, table: arguments = dbify.mysql.column.isValid(
 local bool: result, table: arguments = dbify.mysql.column.areValid(
   string: tableName,
   table: {
-    --These are column names that has to be validated
+    --Columns to be validated
     string: columnName,
     ...
   },
@@ -70,7 +68,7 @@ local bool: result, table: arguments = dbify.mysql.column.areValid(
 local bool: result, table: arguments = dbify.mysql.column.delete(
   string: tableName,
   table: {
-    --These are column names that has to be deleted
+    --Columns to be deleted
     string: columnName,
     ...
   },
@@ -86,12 +84,12 @@ local bool: result, table: arguments = dbify.mysql.column.delete(
 local bool: result, table: arguments = dbify.mysql.data.set(
   string: tableName,
   table: {
-    --These are columns that has to be updated w/ their respective values
+    --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
     ...
   },
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
     ...
   },
@@ -107,12 +105,12 @@ local bool: result, table: arguments = dbify.mysql.data.set(
 local table: result, table: arguments = dbify.mysql.data.get(
   string: tableName,
   table: {
-    --These are columns whose values are to be retrieved
+    --Columns whose values are to be retrieved
     string: columnName,
     ...
   },
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
     ...
   },
