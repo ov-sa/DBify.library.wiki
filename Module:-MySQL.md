@@ -6,9 +6,6 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 
 ## ━ APIs
 
-> ### ⚠️ Disclaimer:
-> **Syntax #2 should only be used in conjunction w/ [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)**
-
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
