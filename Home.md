@@ -48,5 +48,5 @@ syncSerial = true
 
 ---
 
-## ━ How to find Module's APIs?
+## ━ How to find Module APIs?
 Head over to the sidebar (**Modules**) and select the module you want to view further more about.
