@@ -11,6 +11,7 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 async(function(self)
   local result = try({
     exec = function(self)
+      --Use all DBify APIs in here inorder to catch exceptions
       local tableName = "mytable"
       local isTableExisting = dbify.mysql.table.isValid(tableName)
       if not isTableExisting then return false end
@@ -18,6 +19,7 @@ async(function(self)
     end,
 
     catch = function(error)
+      --Any error in the above handle shall terminate & trigger this catch block
       print(error)
       return false
     end
