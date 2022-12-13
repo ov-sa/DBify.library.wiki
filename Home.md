@@ -20,9 +20,8 @@
 6. restart `assetify_library` to load the module.
 7. Presuming you have installed the library, this page guides you on how to get started with the library!
 8. Initialize **DBify**'s module within the resource you want to use it as indicated below:
-    > --Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
-
     ```lua
+    --Add the below code once in either of the server-sided `.lua` script of the resource you want to use within:
     --Declare it globally only once
     loadstring(exports.assetify_library:import("scheduler"))()
     
