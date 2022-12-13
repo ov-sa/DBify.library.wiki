@@ -11,7 +11,6 @@ For servers such as `DayZ`, `Roleplay`, `RPG` efficient & reliable inventory man
 ##### @Objective: Fetches all existing inventories.
 ```lua
 local table: result, table: arguments = dbify.inventory.fetchAll(
-  thread: self,
   table: {
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
@@ -26,7 +25,6 @@ local table: result, table: arguments = dbify.inventory.fetchAll(
 ##### @Objective: Ensures/Whitelists inventory's items.
 ```lua
 local bool: result, table: arguments = dbify.inventory.ensureItems(
-  thread: self,
   table: {
     --These are items that has to be ensured
     [string: itemName] = true,
@@ -42,7 +40,6 @@ local bool: result, table: arguments = dbify.inventory.ensureItems(
 ##### @Objective: Creates a new inventory.
 ```lua
 local int: inventoryID, table: arguments = dbify.inventory.create(
-  thread: self,
   ~: ...arguments
 )
 ```
@@ -53,7 +50,6 @@ local int: inventoryID, table: arguments = dbify.inventory.create(
 ##### @Objective: Deletes an existing inventory.
 ```lua
 local bool: result, table: arguments = dbify.inventory.delete(
-  thread: self,
   int: inventoryID,
   ~: ...arguments
 )
@@ -65,7 +61,6 @@ local bool: result, table: arguments = dbify.inventory.delete(
 ##### @Objective: Sets inventory datas of a valid inventory.
 ```lua
 local bool: result, table: arguments = dbify.inventory.setData(
-  thread: self,
   int: inventoryID,
   table: {
     --These are columns that has to be updated w/ their respective values
@@ -82,7 +77,6 @@ local bool: result, table: arguments = dbify.inventory.setData(
 ##### @Objective: Retrieves inventory datas of a valid inventory.
 ```lua
 local table: result, table: arguments = dbify.inventory.getData(
-  thread: self,
   int: inventoryID,
   table: {
     --These are columns whose values are to be retrieved
@@ -99,7 +93,6 @@ local table: result, table: arguments = dbify.inventory.getData(
 ##### @Objective: Adds an ensured item into a valid inventory.
 ```lua
 local bool: result, table: arguments = dbify.inventory.item.add(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items that has to be added to the inventory w/ their respective counts
@@ -116,7 +109,6 @@ local bool: result, table: arguments = dbify.inventory.item.add(
 ##### @Objective: Removes an ensured item from a valid inventory.
 ```lua
 local bool: result, table: arguments = dbify.inventory.item.remove(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items that has to be removed from the inventory w/ their respective counts
@@ -133,7 +125,6 @@ local bool: result, table: arguments = dbify.inventory.item.remove(
 ##### @Objective: Sets item properties of ensured items.
 ```lua
 local bool: result, table: arguments = dbify.inventory.item.setProperty(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items whose properties are to be updated
@@ -156,7 +147,6 @@ local bool: result, table: arguments = dbify.inventory.item.setProperty(
 ##### @Objective: Retrieves item properties of ensured items.
 ```lua
 local table: result, table: arguments = dbify.inventory.item.getProperty(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items whose properties are to be retrieved
@@ -179,7 +169,6 @@ local table: result, table: arguments = dbify.inventory.item.getProperty(
 ##### @Objective: Sets item datas of ensured items.
 ```lua
 local bool: result, table: arguments = dbify.inventory.item.setData(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items whose datas are to be updated
@@ -202,7 +191,6 @@ local bool: result, table: arguments = dbify.inventory.item.setData(
 ##### @Objective: Retrieves item datas of ensured items.
 ```lua
 local table: result, table: arguments = dbify.inventory.item.getData(
-  thread: self,
   int: inventoryID,
   table: {
     --These are items whose datas are to be retrieved
