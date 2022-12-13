@@ -5,6 +5,26 @@ This module simulates and mimics `Sequelize` (ORM) like simple, efficient & reli
 Wait no more, switch to DBify and eliminate the extra hassle & worries regarding [sql-injection](https://www.w3schools.com/sql/sql_injection.asp) & server freezing/network-trouble; Let DBify increase your productivity & manage it for you right out of the box😉.
 
 ## ━ APIs
+> ### ⚠️ Recommendation:
+> **Prefer using APIs w/n [`try`](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader#-assetifythreadtry-shared) scope to catch exceptions as indicated below:**
+```lua
+async(function(self)
+  try({
+    exec = function(self)
+      local tableName = "mytable"
+      result = dbify.mysql.table.isValid(tableName)
+      result = dbify.mysql.table.fetchContents(tableName)
+      result = dbify.mysql.table.fetchContents(tableName, {{"password", "MyUsername"}})
+      result = dbify.mysql.column.isValid(tableName, "password")
+      result = dbify.mysql.column.areValid(tableName, {"password"})
+      result = dbify.mysql.column.delete(tableName, {"password"})
+      result = dbify.mysql.data.set(tableName, { {"test", "testValue3"} }, { {"username", "MyUsername"} })
+      result = dbify.mysql.data.get(tableName, { "test" }, { {"username", "MyUsername"} }, true)
+    end,
+    catch = function(error) print(error) end
+  })
+end):resume()
+```
 
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
