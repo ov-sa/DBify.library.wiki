@@ -15,7 +15,7 @@ local table: result, table: arguments = dbify.account.fetchAll(
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -26,7 +26,7 @@ local table: result, table: arguments = dbify.account.fetchAll(
 ```lua
 local bool: result, table: arguments = dbify.account.create(
   string: accountName,
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -37,7 +37,7 @@ local bool: result, table: arguments = dbify.account.create(
 ```lua
 local bool: result, table: arguments = dbify.account.delete(
   string: accountName,
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -53,7 +53,7 @@ local bool: result, table: arguments = dbify.account.setData(
     {string: columnName, ~: columnValue},
     ...
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
 
@@ -69,6 +69,6 @@ local table: result, table: arguments = dbify.account.getData(
     string: columnName,
     ...
   },
-  table: arguments
+  ~: ...arguments
 )
 ```
