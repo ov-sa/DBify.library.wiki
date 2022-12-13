@@ -38,15 +38,5 @@ end)
 
 ---
 
-## ━ How to toggle Account/Serial Sync?
-
-Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings as per your requirements.
-```lua
-syncAccount = true
-syncSerial = true
-```
-
----
-
 ## ━ How to find Module APIs?
 Head over to the sidebar (**Modules**) and select the module you want to view further more about.
