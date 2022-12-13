@@ -10,14 +10,13 @@ Module can either be used for custom accounts (Automated sync has to be disabled
 ### ━ dbify.account.fetchAll() (Server)
 ##### @Objective: Fetches all existing accounts.
 ```lua
-local table: result, table: arguments = self:await(dbify.account.fetchAll(
-  thread: self,
+local table: result, table: arguments = dbify.account.fetchAll(
   table: {
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
   table: arguments
-))
+)
 ```
 
 ---
@@ -25,11 +24,10 @@ local table: result, table: arguments = self:await(dbify.account.fetchAll(
 ### ━ dbify.account.create() (Server)
 ##### @Objective: Creates a new account.
 ```lua
-local bool: result, table: arguments = self:await(dbify.account.create(
-  thread: self,
+local bool: result, table: arguments = dbify.account.create(
   string: accountName,
   table: arguments
-))
+)
 ```
 
 ---
@@ -37,11 +35,10 @@ local bool: result, table: arguments = self:await(dbify.account.create(
 ### ━ dbify.account.delete() (Server)
 ##### @Objective: Deletes an existing account.
 ```lua
-local bool: result, table: arguments = self:await(dbify.account.delete(
-  thread: self,
+local bool: result, table: arguments = dbify.account.delete(
   string: accountName,
   table: arguments
-))
+)
 ```
 
 ---
@@ -49,8 +46,7 @@ local bool: result, table: arguments = self:await(dbify.account.delete(
 ### ━ dbify.account.setData() (Server)
 ##### @Objective: Sets account datas of a valid account.
 ```lua
-local bool: result, table: arguments = self:await(dbify.account.setData(
-  thread: self,
+local bool: result, table: arguments = dbify.account.setData(
   string: accountName,
   table: {
     --These are columns that has to be updated w/ their respective values
@@ -58,7 +54,7 @@ local bool: result, table: arguments = self:await(dbify.account.setData(
     ...
   },
   table: arguments
-))
+)
 ```
 
 ---
@@ -66,8 +62,7 @@ local bool: result, table: arguments = self:await(dbify.account.setData(
 ### ━ dbify.account.getData() (Server)
 ##### @Objective: Retrieves account datas of a valid account.
 ```lua
-local table: result, table: arguments = self:await(dbify.account.getData(
-  thread: self,
+local table: result, table: arguments = dbify.account.getData(
   string: accountName,
   table: {
     --These are columns whose values are to be retrieved
@@ -75,5 +70,5 @@ local table: result, table: arguments = self:await(dbify.account.getData(
     ...
   },
   table: arguments
-))
+)
 ```
