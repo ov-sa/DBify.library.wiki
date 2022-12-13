@@ -38,7 +38,6 @@ local table: result, table: arguments = self:await(dbify.mysql.table.fetchConten
 ### ━ dbify.mysql.column.isValid() (Server)
 ##### @Objective: Validates the existence of column of a valid MySQL table.
 ```lua
---Syntax #2:
 local bool: result, table: arguments = self:await(dbify.mysql.column.isValid(
   thread: self,
   string: tableName,
