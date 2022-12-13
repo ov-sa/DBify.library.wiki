@@ -12,7 +12,7 @@ Module can either be used for custom accounts (Automated sync has to be disabled
 ```lua
 local table: result, table: arguments = dbify.account.fetchAll(
   table: {
-    --These are conditional datas that has to be used for the query
+    --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
   },
   ~: ...arguments
