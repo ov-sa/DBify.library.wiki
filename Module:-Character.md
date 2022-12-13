@@ -10,14 +10,13 @@ This module provides a custom character management interface to integrate w/ you
 ### ━ dbify.character.fetchAll() (Server)
 ##### @Objective: Fetches all existing characters.
 ```lua
-local table: result, table: arguments = self:await(dbify.character.fetchAll(
-  thread: self,
+local table: result, table: arguments = dbify.character.fetchAll(
   table: {
     --These are conditional datas that has to be used for the query
     {string: columnName, ~: columnValue},
   },
   table: arguments
-))
+)
 ```
 
 ---
@@ -25,10 +24,9 @@ local table: result, table: arguments = self:await(dbify.character.fetchAll(
 ### ━ dbify.character.create() (Server)
 ##### @Objective: Creates a new character.
 ```lua
-local int: characterID, table: arguments = self:await(dbify.character.create(
-  thread: self,
+local int: characterID, table: arguments = dbify.character.create(
   table: arguments
-))
+)
 ```
 
 ---
@@ -36,11 +34,10 @@ local int: characterID, table: arguments = self:await(dbify.character.create(
 ### ━ dbify.character.delete() (Server)
 ##### @Objective: Deletes an existing character.
 ```lua
-local bool: result, table: arguments = self:await(dbify.character.delete(
-  thread: self,
+local bool: result, table: arguments = dbify.character.delete(
   int: characterID,
   table: arguments
-))
+)
 ```
 
 ---
@@ -48,8 +45,7 @@ local bool: result, table: arguments = self:await(dbify.character.delete(
 ### ━ dbify.character.setData() (Server)
 ##### @Objective: Sets character datas of a valid character.
 ```lua
-local bool: result, table: arguments = self:await(dbify.character.setData(
-  thread: self,
+local bool: result, table: arguments = dbify.character.setData(
   int: characterID,
   table: {
     --These are columns that has to be updated w/ their respective values
@@ -57,7 +53,7 @@ local bool: result, table: arguments = self:await(dbify.character.setData(
     ...
   },
   table: arguments
-))
+)
 ```
 
 ---
@@ -65,8 +61,7 @@ local bool: result, table: arguments = self:await(dbify.character.setData(
 ### ━ dbify.character.getData() (Server)
 ##### @Objective: Retrieves character datas of a valid character.
 ```lua
-local table: result, table: arguments = self:await(dbify.character.getData(
-  thread: self,
+local table: result, table: arguments = dbify.character.getData(
   int: characterID,
   table: {
     --These are columns whose values are to be retrieved
@@ -74,5 +69,5 @@ local table: result, table: arguments = self:await(dbify.character.getData(
     ...
   },
   table: arguments
-))
+)
 ```
