@@ -40,7 +40,7 @@ end)
 
 ## ━ How to turn off auto Account/Serial synchronization?
 
-Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings.
+Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings as per your requirements.
 ```lua
 syncAccount = true
 syncSerial = true
