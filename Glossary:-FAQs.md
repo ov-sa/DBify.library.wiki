@@ -3,6 +3,16 @@ Yes, its completely a standalone Assetify module built from ground up with heavy
 
 ---
 
+## ━ How to toggle Native Account/Serial Sync?
+
+Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify synchronization settings as per your requirements.
+```lua
+syncNativeAccounts = true
+syncNativeSerials = true
+```
+
+---
+
 ### ━ What's recommended way to use module APIs?
 DBify's APIs are recommended to be used w/n [`try`](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader#-assetifythreadtry-shared) scope to catch exceptions as such indicated below:
 ```lua
