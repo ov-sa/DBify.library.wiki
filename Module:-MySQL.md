@@ -40,7 +40,6 @@ local table: result, table: arguments = dbify.mysql.table.fetchContents(
 local bool: result, table: arguments = dbify.mysql.column.isValid(
   string: tableName,
   string: columnName,
-  string: columnName,
   ~: ...arguments
 )
   ~: ...arguments
