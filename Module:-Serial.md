@@ -14,6 +14,7 @@ local table: result, table: arguments = dbify.module.serial.fetchAll(
   table: {
     --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
+    ...
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   ~: ...arguments
