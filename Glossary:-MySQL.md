@@ -28,6 +28,7 @@ local table: result, table: arguments = dbify.mysql.table.fetchContents(
     {string: columnName, ~: columnValue},
     ...
   },
+  bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
   ~: ...arguments
 )
 ```
