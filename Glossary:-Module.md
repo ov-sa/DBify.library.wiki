@@ -45,7 +45,7 @@ local table: result, table: arguments = cModule.fetchAll(
 ##### @Objective: Creates a new identity.
 ```lua
 local bool: result, table: arguments = cModule.create(
-  ~: identifier,
+  ~: ...values, --Values should be passed in the order as specified within the structure
   ~: ...arguments
 )
 ```
