@@ -1,6 +1,6 @@
 ### ━ Glossary
 - [MySQL](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-MySQL)
-- [Modules](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-Modules)
+- [Module](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-Module)
 - [FAQs](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Modules
