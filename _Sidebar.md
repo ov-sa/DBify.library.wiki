@@ -1,6 +1,6 @@
 ### ━ Glossary
-- [APIs](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-APIs)
 - [MySQL](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-MySQL)
+- [Modules](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-Modules)
 - [FAQs](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Modules
