@@ -16,10 +16,10 @@ local table: cModule = dbify.createModule({
 
 ## ━ Methods
 
-### ━ dbify.module.account.fetchAll() (Server)
+### ━ cModule.fetchAll() (Server)
 ##### @Objective: Fetches all existing accounts.
 ```lua
-local table: result, table: arguments = dbify.module.account.fetchAll(
+local table: result, table: arguments = cModule.fetchAll(
   table: {
     --Conditional datas to be used for the query
     {string: columnName, ~: columnValue},
@@ -32,33 +32,33 @@ local table: result, table: arguments = dbify.module.account.fetchAll(
 
 ---
 
-### ━ dbify.module.account.create() (Server)
-##### @Objective: Creates a new account.
+### ━ cModule.create() (Server)
+##### @Objective: Creates a new identity.
 ```lua
-local bool: result, table: arguments = dbify.module.account.create(
-  string: accountName,
+local bool: result, table: arguments = cModule.create(
+  ~: identifier,
   ~: ...arguments
 )
 ```
 
 ---
 
-### ━ dbify.module.account.delete() (Server)
-##### @Objective: Deletes an existing account.
+### ━ cModule.delete() (Server)
+##### @Objective: Deletes an existing identity.
 ```lua
-local bool: result, table: arguments = dbify.module.account.delete(
-  string: accountName,
+local bool: result, table: arguments = cModule.delete(
+  ~: identifier,
   ~: ...arguments
 )
 ```
 
 ---
 
-### ━ dbify.module.account.setData() (Server)
-##### @Objective: Sets account datas of a valid account.
+### ━ cModule.setData() (Server)
+##### @Objective: Sets identity datas of a valid identity.
 ```lua
-local bool: result, table: arguments = dbify.module.account.setData(
-  string: accountName,
+local bool: result, table: arguments = cModule.setData(
+  ~: identifier,
   table: {
     --Columns to be updated w/ their respective values
     {string: columnName, ~: columnValue},
@@ -70,11 +70,11 @@ local bool: result, table: arguments = dbify.module.account.setData(
 
 ---
 
-### ━ dbify.module.account.getData() (Server)
-##### @Objective: Retrieves account datas of a valid account.
+### ━ cModule.getData() (Server)
+##### @Objective: Retrieves identity datas of a valid identity.
 ```lua
-local table: result, table: arguments = dbify.module.account.getData(
-  string: accountName,
+local table: result, table: arguments = cModule.getData(
+  ~: identifier,
   table: {
     --Columns whose values are to be retrieved
     string: columnName,
