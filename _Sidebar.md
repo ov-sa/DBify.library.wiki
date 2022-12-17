@@ -1,4 +1,5 @@
 ### ━ Glossary
+- [APIs](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-APIs)
 - [MySQL](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-MySQL)
 - [FAQs](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs)
 
