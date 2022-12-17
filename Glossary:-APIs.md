@@ -17,7 +17,7 @@ local table: cModule = dbify.createModule({
 ## ━ Methods
 
 ### ━ cModule.fetchAll() (Server)
-##### @Objective: Fetches all existing accounts.
+##### @Objective: Fetches all existing identities.
 ```lua
 local table: result, table: arguments = cModule.fetchAll(
   table: {
