@@ -43,6 +43,21 @@ local bool: result, table: arguments = dbify.mysql.table.areValid(
 
 ---
 
+### ━ dbify.mysql.table.delete()
+##### @Objective: Deletes specified tables from the database.
+```lua
+local bool: result, table: arguments = dbify.mysql.table.delete(
+  table: {
+    --Tables to be deleted
+    string: tableName,
+    ...
+  },
+  ~: ...arguments
+)
+```
+
+---
+
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches desired contents of a valid MySQL table.
 ```lua
