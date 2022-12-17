@@ -7,6 +7,16 @@ Wait no more, switch to DBify and eliminate the extra hassle & worries regarding
 ## ━ APIs
 > #### 📌 [**Recommended API Usage**](https://github.com/ov-sa/DBify-Library/wiki/Glossary:-FAQs#-whats-recommended-way-to-use-module-apis)
 
+### ━ dbify.mysql.table.fetchList() (Server)
+##### @Objective: Fetches the list of tables within the database.
+```lua
+local table: result, table: arguments = dbify.mysql.table.fetchList(
+  ~: ...arguments
+)
+```
+
+---
+
 ### ━ dbify.mysql.table.isValid() (Server)
 ##### @Objective: Validates the existence of a MySQL table.
 ```lua
@@ -29,6 +39,17 @@ local table: result, table: arguments = dbify.mysql.table.fetchContents(
     ...
   },
   bool: isSoloFetch, --Enabling this returns only first row of the retrieved result
+  ~: ...arguments
+)
+```
+
+---
+
+### ━ dbify.mysql.column.fetchList() (Server)
+##### @Objective: Fetches the list of columns within a valid MySQL table.
+```lua
+local table: result, table: arguments = dbify.mysql.column.fetchList(
+  string: tableName
   ~: ...arguments
 )
 ```
