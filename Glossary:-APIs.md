@@ -7,9 +7,9 @@ local table: cModule = dbify.createModule({
     structure = {
         --Structure based on which the table shall be created
         {"id", "BIGINT AUTO_INCREMENT PRIMARY KEY"},
-        {"name, "TEXT NOT NULL"},
-        {"age, "INT"},
-        {"country, "TEXT DEFAULT='N/A'"}
+        {"name", "TEXT NOT NULL"},
+        {"age", "INT"},
+        {"country", "TEXT DEFAULT='N/A'"}
     }
 })
 ```
