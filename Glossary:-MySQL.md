@@ -28,6 +28,21 @@ local bool: result, table: arguments = dbify.mysql.table.isValid(
 
 ---
 
+### ━ dbify.mysql.table.areValid() (Server)
+##### @Objective: Validates the existence of multiple MySQL tables.
+```lua
+local bool: result, table: arguments = dbify.mysql.table.areValid(
+  table: {
+    --Tables to be validated
+    string: tableName,
+    ...
+  },
+  ~: ...arguments
+)
+```
+
+---
+
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches desired contents of a valid MySQL table.
 ```lua
