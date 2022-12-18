@@ -48,7 +48,10 @@ local bool: result, table: arguments = dbify.mysql.table.areValid(
 ```lua
 local bool: result, table: arguments = dbify.mysql.table.create(
   string: tableName,
-  table: structure,
+  table: {
+    {string: columnName, string: columnType},
+    ...
+  },
   ~: ...arguments
 )
 ```
