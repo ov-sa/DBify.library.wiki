@@ -43,6 +43,18 @@ local bool: result, table: arguments = dbify.mysql.table.areValid(
 
 ---
 
+### ━ dbify.mysql.table.create()
+##### @Objective: Creates a fresh table as per desired structure.
+```lua
+local bool: result, table: arguments = dbify.mysql.table.create(
+  string: tableName,
+  table: structure,
+  ~: ...arguments
+)
+```
+
+---
+
 ### ━ dbify.mysql.table.delete()
 ##### @Objective: Deletes specified tables from the database.
 ```lua
