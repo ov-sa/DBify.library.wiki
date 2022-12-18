@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Want to create your own module instead of the ones we shipped within DBify? Panic no more, we've prepared support for custom modules already to suit various strategies!
+Want to create your own modules instead of the ones we shipped within DBify? Panic no more, we've prepared support for custom modules already to suit various strategies!
 
 Managing database never been easier: Specify your module structure & get the module ready in matter of seconds with all essential methods as noted down below inherited automatically for you to get started 😃.
 
