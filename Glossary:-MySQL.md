@@ -37,6 +37,7 @@ local bool: result, table: arguments = dbify.mysql.table.areValid(
     string: tableName,
     ...
   },
+  bool: isFetchInvalid, --Enabling this returns only invalid tables
   ~: ...arguments
 )
 ```
@@ -123,6 +124,7 @@ local bool: result, table: arguments = dbify.mysql.column.areValid(
     string: columnName,
     ...
   },
+  bool: isFetchInvalid, --Enabling this returns only invalid columns
   ~: ...arguments
 )
 ```
