@@ -74,6 +74,21 @@ local bool: result, table: arguments = dbify.mysql.table.delete(
 
 ---
 
+### ━ dbify.mysql.table.truncate()
+##### @Objective: Deletes specified tables from the database.
+```lua
+local bool: result, table: arguments = dbify.mysql.table.truncate(
+  table: {
+    --Tables to be truncated
+    string: tableName,
+    ...
+  },
+  ~: ...arguments
+)
+```
+
+---
+
 ### ━ dbify.mysql.table.fetchContents() (Server)
 ##### @Objective: Fetches desired contents of a valid MySQL table.
 ```lua
