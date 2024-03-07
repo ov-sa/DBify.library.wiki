@@ -2,8 +2,8 @@
 
 ## ━ How to get started?
 
-1. Head over to Assetify's [releases](https://github.com/ov-sa/Assetify.library/releases) and download the latest build.
-2. Head over to DBify's [releases](https://github.com/ov-sa/DBify.library/releases) and download the latest build.
+1. Head over to Assetify.library's [releases](https://github.com/ov-sa/Assetify.library/releases) and download the latest build.
+2. Head over to DBify.library's 's [releases](https://github.com/ov-sa/DBify.library/releases) and download the latest build.
 3. Drag and drop the **module** folder into your `YourMTAFolder/server/mods/deathmatch/resources/[Library]/assetify_library/files/assets` after unzipping.
 4. Head over to `assetify_library/files/assets/module/DBify_Library/dep/connection.lua` and modify your MySQL credentials.
     ```lua
